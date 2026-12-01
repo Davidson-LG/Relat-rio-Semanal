@@ -1,31 +1,86 @@
 {
-  "gerado_em": "2026-11-23T23:46:20",
-  "data_referencia": "2026-11-23",
+  "gerado_em": "2026-12-01T01:45:39",
+  "data_referencia": "2026-12-01",
   "texto": null,
   "graficos": {
     "treasury": {
       "atual": {
-        "data": "2026-11-23",
+        "data": "2026-11-30",
         "pontos": [
           {
             "vertice": "1 mes",
             "anos": 0.08333333333333333,
-            "taxa": 4.2
+            "taxa": 4.28
           },
           {
             "vertice": "3 meses",
             "anos": 0.25,
-            "taxa": 4.37
+            "taxa": 4.32
           },
           {
             "vertice": "6 meses",
             "anos": 0.5,
-            "taxa": 4.45
+            "taxa": 4.5
           },
           {
             "vertice": "1 ano",
             "anos": 1,
-            "taxa": 4.57
+            "taxa": 4.64
+          },
+          {
+            "vertice": "2 anos",
+            "anos": 2,
+            "taxa": 4.74
+          },
+          {
+            "vertice": "5 anos",
+            "anos": 5,
+            "taxa": 4.76
+          },
+          {
+            "vertice": "7 anos",
+            "anos": 7,
+            "taxa": 4.83
+          },
+          {
+            "vertice": "10 anos",
+            "anos": 10,
+            "taxa": 4.93
+          },
+          {
+            "vertice": "20 anos",
+            "anos": 20,
+            "taxa": 5.35
+          },
+          {
+            "vertice": "30 anos",
+            "anos": 30,
+            "taxa": 5.31
+          }
+        ]
+      },
+      "1 semana": {
+        "data": "2026-11-24",
+        "pontos": [
+          {
+            "vertice": "1 mes",
+            "anos": 0.08333333333333333,
+            "taxa": 4.21
+          },
+          {
+            "vertice": "3 meses",
+            "anos": 0.25,
+            "taxa": 4.36
+          },
+          {
+            "vertice": "6 meses",
+            "anos": 0.5,
+            "taxa": 4.46
+          },
+          {
+            "vertice": "1 ano",
+            "anos": 1,
+            "taxa": 4.59
           },
           {
             "vertice": "2 anos",
@@ -35,17 +90,17 @@
           {
             "vertice": "5 anos",
             "anos": 5,
-            "taxa": 4.74
+            "taxa": 4.69
           },
           {
             "vertice": "7 anos",
             "anos": 7,
-            "taxa": 4.81
+            "taxa": 4.79
           },
           {
             "vertice": "10 anos",
             "anos": 10,
-            "taxa": 4.92
+            "taxa": 4.91
           },
           {
             "vertice": "20 anos",
@@ -55,122 +110,67 @@
           {
             "vertice": "30 anos",
             "anos": 30,
-            "taxa": 5.29
-          }
-        ]
-      },
-      "1 semana": {
-        "data": "2026-11-16",
-        "pontos": [
-          {
-            "vertice": "1 mes",
-            "anos": 0.08333333333333333,
-            "taxa": 4.1
-          },
-          {
-            "vertice": "3 meses",
-            "anos": 0.25,
-            "taxa": 4.34
-          },
-          {
-            "vertice": "6 meses",
-            "anos": 0.5,
-            "taxa": 4.42
-          },
-          {
-            "vertice": "1 ano",
-            "anos": 1,
-            "taxa": 4.62
-          },
-          {
-            "vertice": "2 anos",
-            "anos": 2,
-            "taxa": 4.83
-          },
-          {
-            "vertice": "5 anos",
-            "anos": 5,
-            "taxa": 4.93
-          },
-          {
-            "vertice": "7 anos",
-            "anos": 7,
-            "taxa": 5.01
-          },
-          {
-            "vertice": "10 anos",
-            "anos": 10,
-            "taxa": 5.12
-          },
-          {
-            "vertice": "20 anos",
-            "anos": 20,
-            "taxa": 5.51
-          },
-          {
-            "vertice": "30 anos",
-            "anos": 30,
-            "taxa": 5.46
+            "taxa": 5.3
           }
         ]
       },
       "1 mes": {
-        "data": "2026-10-23",
+        "data": "2026-10-30",
         "pontos": [
           {
             "vertice": "1 mes",
             "anos": 0.08333333333333333,
-            "taxa": 4.11
+            "taxa": 4.06
           },
           {
             "vertice": "3 meses",
             "anos": 0.25,
-            "taxa": 4.22
+            "taxa": 4.16
           },
           {
             "vertice": "6 meses",
             "anos": 0.5,
-            "taxa": 4.3
+            "taxa": 4.25
           },
           {
             "vertice": "1 ano",
             "anos": 1,
-            "taxa": 4.44
+            "taxa": 4.36
           },
           {
             "vertice": "2 anos",
             "anos": 2,
-            "taxa": 4.69
+            "taxa": 4.56
           },
           {
             "vertice": "5 anos",
             "anos": 5,
-            "taxa": 4.82
+            "taxa": 4.71
           },
           {
             "vertice": "7 anos",
             "anos": 7,
-            "taxa": 4.89
+            "taxa": 4.8
           },
           {
             "vertice": "10 anos",
             "anos": 10,
-            "taxa": 5.0
+            "taxa": 4.94
           },
           {
             "vertice": "20 anos",
             "anos": 20,
-            "taxa": 5.37
+            "taxa": 5.34
           },
           {
             "vertice": "30 anos",
             "anos": 30,
-            "taxa": 5.33
+            "taxa": 5.31
           }
         ]
       },
       "6 meses": {
-        "data": "2026-05-22",
+        "data": "2026-06-02",
         "pontos": [
           {
             "vertice": "1 mes",
@@ -180,54 +180,54 @@
           {
             "vertice": "3 meses",
             "anos": 0.25,
-            "taxa": 3.68
+            "taxa": 3.77
           },
           {
             "vertice": "6 meses",
             "anos": 0.5,
-            "taxa": 3.79
+            "taxa": 3.78
           },
           {
             "vertice": "1 ano",
             "anos": 1,
-            "taxa": 3.86
+            "taxa": 3.82
           },
           {
             "vertice": "2 anos",
             "anos": 2,
-            "taxa": 4.13
+            "taxa": 4.05
           },
           {
             "vertice": "5 anos",
             "anos": 5,
-            "taxa": 4.27
+            "taxa": 4.17
           },
           {
             "vertice": "7 anos",
             "anos": 7,
-            "taxa": 4.41
+            "taxa": 4.31
           },
           {
             "vertice": "10 anos",
             "anos": 10,
-            "taxa": 4.56
+            "taxa": 4.46
           },
           {
             "vertice": "20 anos",
             "anos": 20,
-            "taxa": 5.06
+            "taxa": 4.97
           },
           {
             "vertice": "30 anos",
             "anos": 30,
-            "taxa": 5.07
+            "taxa": 4.97
           }
         ]
       }
     },
     "curva_di": {
       "atual": {
-        "data": "2026-11-23",
+        "data": "2026-11-30",
         "pontos": [
           {
             "dias_corridos": 1,
@@ -235,1409 +235,1404 @@
             "taxa_di": 0.1365
           },
           {
-            "dias_corridos": 3,
-            "dias_uteis": 3,
-            "taxa_di": 0.13648
-          },
-          {
-            "dias_corridos": 4,
-            "dias_uteis": 4,
-            "taxa_di": 0.13647
-          },
-          {
             "dias_corridos": 7,
             "dias_uteis": 5,
-            "taxa_di": 0.13647
-          },
-          {
-            "dias_corridos": 8,
-            "dias_uteis": 6,
-            "taxa_di": 0.13647
+            "taxa_di": 0.13678
           },
           {
             "dias_corridos": 14,
             "dias_uteis": 10,
-            "taxa_di": 0.13675
+            "taxa_di": 0.13682
+          },
+          {
+            "dias_corridos": 15,
+            "dias_uteis": 11,
+            "taxa_di": 0.13682
+          },
+          {
+            "dias_corridos": 16,
+            "dias_uteis": 12,
+            "taxa_di": 0.13683
+          },
+          {
+            "dias_corridos": 17,
+            "dias_uteis": 13,
+            "taxa_di": 0.13683
+          },
+          {
+            "dias_corridos": 18,
+            "dias_uteis": 14,
+            "taxa_di": 0.13683
           },
           {
             "dias_corridos": 21,
             "dias_uteis": 15,
-            "taxa_di": 0.13689
-          },
-          {
-            "dias_corridos": 22,
-            "dias_uteis": 16,
-            "taxa_di": 0.13691
+            "taxa_di": 0.13683
           },
           {
             "dias_corridos": 23,
             "dias_uteis": 17,
-            "taxa_di": 0.13692
+            "taxa_di": 0.13683
           },
           {
-            "dias_corridos": 24,
-            "dias_uteis": 18,
-            "taxa_di": 0.13694
-          },
-          {
-            "dias_corridos": 25,
+            "dias_corridos": 28,
             "dias_uteis": 19,
-            "taxa_di": 0.13695
+            "taxa_di": 0.13684
+          },
+          {
+            "dias_corridos": 29,
+            "dias_uteis": 20,
+            "taxa_di": 0.13684
           },
           {
             "dias_corridos": 30,
-            "dias_uteis": 22,
-            "taxa_di": 0.13698
+            "dias_uteis": 21,
+            "taxa_di": 0.13684
           },
           {
             "dias_corridos": 35,
-            "dias_uteis": 24,
-            "taxa_di": 0.13699
+            "dias_uteis": 23,
+            "taxa_di": 0.13684
           },
           {
-            "dias_corridos": 36,
-            "dias_uteis": 25,
-            "taxa_di": 0.137
+            "dias_corridos": 46,
+            "dias_uteis": 32,
+            "taxa_di": 0.13688
           },
           {
-            "dias_corridos": 37,
-            "dias_uteis": 26,
-            "taxa_di": 0.13701
+            "dias_corridos": 49,
+            "dias_uteis": 33,
+            "taxa_di": 0.13689
           },
           {
-            "dias_corridos": 42,
-            "dias_uteis": 28,
-            "taxa_di": 0.13702
+            "dias_corridos": 51,
+            "dias_uteis": 35,
+            "taxa_di": 0.13689
           },
           {
-            "dias_corridos": 53,
-            "dias_uteis": 37,
-            "taxa_di": 0.13721
-          },
-          {
-            "dias_corridos": 56,
-            "dias_uteis": 38,
-            "taxa_di": 0.13722
+            "dias_corridos": 52,
+            "dias_uteis": 36,
+            "taxa_di": 0.13689
           },
           {
             "dias_corridos": 58,
             "dias_uteis": 40,
-            "taxa_di": 0.13725
+            "taxa_di": 0.1369
           },
           {
             "dias_corridos": 59,
             "dias_uteis": 41,
-            "taxa_di": 0.13726
+            "taxa_di": 0.13691
           },
           {
             "dias_corridos": 60,
             "dias_uteis": 42,
-            "taxa_di": 0.13728
+            "taxa_di": 0.13691
           },
           {
-            "dias_corridos": 65,
-            "dias_uteis": 45,
-            "taxa_di": 0.13731
+            "dias_corridos": 63,
+            "dias_uteis": 43,
+            "taxa_di": 0.13691
           },
           {
-            "dias_corridos": 67,
-            "dias_uteis": 47,
-            "taxa_di": 0.13733
+            "dias_corridos": 74,
+            "dias_uteis": 50,
+            "taxa_di": 0.13686
           },
           {
-            "dias_corridos": 70,
-            "dias_uteis": 48,
-            "taxa_di": 0.13734
+            "dias_corridos": 77,
+            "dias_uteis": 51,
+            "taxa_di": 0.13686
+          },
+          {
+            "dias_corridos": 78,
+            "dias_uteis": 52,
+            "taxa_di": 0.13685
+          },
+          {
+            "dias_corridos": 79,
+            "dias_uteis": 53,
+            "taxa_di": 0.13685
           },
           {
             "dias_corridos": 81,
             "dias_uteis": 55,
-            "taxa_di": 0.13785
-          },
-          {
-            "dias_corridos": 84,
-            "dias_uteis": 56,
-            "taxa_di": 0.13791
-          },
-          {
-            "dias_corridos": 85,
-            "dias_uteis": 57,
-            "taxa_di": 0.13797
+            "taxa_di": 0.13684
           },
           {
             "dias_corridos": 86,
             "dias_uteis": 58,
-            "taxa_di": 0.13803
+            "taxa_di": 0.13682
+          },
+          {
+            "dias_corridos": 87,
+            "dias_uteis": 59,
+            "taxa_di": 0.13682
           },
           {
             "dias_corridos": 88,
             "dias_uteis": 60,
-            "taxa_di": 0.13814
+            "taxa_di": 0.13681
           },
           {
             "dias_corridos": 91,
             "dias_uteis": 61,
-            "taxa_di": 0.13819
+            "taxa_di": 0.13681
           },
           {
-            "dias_corridos": 93,
-            "dias_uteis": 63,
-            "taxa_di": 0.13829
+            "dias_corridos": 105,
+            "dias_uteis": 71,
+            "taxa_di": 0.13684
           },
           {
-            "dias_corridos": 94,
-            "dias_uteis": 64,
-            "taxa_di": 0.13834
+            "dias_corridos": 106,
+            "dias_uteis": 72,
+            "taxa_di": 0.13684
           },
           {
-            "dias_corridos": 95,
-            "dias_uteis": 65,
-            "taxa_di": 0.13839
+            "dias_corridos": 107,
+            "dias_uteis": 73,
+            "taxa_di": 0.13684
           },
           {
-            "dias_corridos": 98,
-            "dias_uteis": 66,
-            "taxa_di": 0.13843
+            "dias_corridos": 108,
+            "dias_uteis": 74,
+            "taxa_di": 0.13684
+          },
+          {
+            "dias_corridos": 109,
+            "dias_uteis": 75,
+            "taxa_di": 0.13685
           },
           {
             "dias_corridos": 112,
             "dias_uteis": 76,
-            "taxa_di": 0.13895
-          },
-          {
-            "dias_corridos": 113,
-            "dias_uteis": 77,
-            "taxa_di": 0.139
-          },
-          {
-            "dias_corridos": 114,
-            "dias_uteis": 78,
-            "taxa_di": 0.13904
-          },
-          {
-            "dias_corridos": 115,
-            "dias_uteis": 79,
-            "taxa_di": 0.13908
-          },
-          {
-            "dias_corridos": 116,
-            "dias_uteis": 80,
-            "taxa_di": 0.13912
+            "taxa_di": 0.13685
           },
           {
             "dias_corridos": 119,
-            "dias_uteis": 81,
-            "taxa_di": 0.13916
+            "dias_uteis": 80,
+            "taxa_di": 0.13685
           },
           {
             "dias_corridos": 120,
+            "dias_uteis": 81,
+            "taxa_di": 0.13686
+          },
+          {
+            "dias_corridos": 121,
             "dias_uteis": 82,
-            "taxa_di": 0.1392
+            "taxa_di": 0.13686
           },
           {
-            "dias_corridos": 126,
-            "dias_uteis": 85,
-            "taxa_di": 0.13932
+            "dias_corridos": 122,
+            "dias_uteis": 83,
+            "taxa_di": 0.13686
           },
           {
-            "dias_corridos": 128,
-            "dias_uteis": 87,
-            "taxa_di": 0.13939
+            "dias_corridos": 135,
+            "dias_uteis": 92,
+            "taxa_di": 0.13676
           },
           {
-            "dias_corridos": 129,
-            "dias_uteis": 88,
-            "taxa_di": 0.13942
+            "dias_corridos": 136,
+            "dias_uteis": 93,
+            "taxa_di": 0.13675
           },
           {
-            "dias_corridos": 142,
-            "dias_uteis": 97,
-            "taxa_di": 0.13987
+            "dias_corridos": 137,
+            "dias_uteis": 94,
+            "taxa_di": 0.13674
+          },
+          {
+            "dias_corridos": 141,
+            "dias_uteis": 96,
+            "taxa_di": 0.13672
           },
           {
             "dias_corridos": 143,
-            "dias_uteis": 98,
-            "taxa_di": 0.13991
+            "dias_uteis": 97,
+            "taxa_di": 0.13671
           },
           {
-            "dias_corridos": 144,
-            "dias_uteis": 99,
-            "taxa_di": 0.13996
-          },
-          {
-            "dias_corridos": 148,
+            "dias_corridos": 149,
             "dias_uteis": 101,
-            "taxa_di": 0.14004
+            "taxa_di": 0.13667
           },
           {
             "dias_corridos": 150,
             "dias_uteis": 102,
-            "taxa_di": 0.14008
+            "taxa_di": 0.13667
           },
           {
-            "dias_corridos": 156,
-            "dias_uteis": 106,
-            "taxa_di": 0.14024
+            "dias_corridos": 151,
+            "dias_uteis": 103,
+            "taxa_di": 0.13666
           },
           {
-            "dias_corridos": 157,
-            "dias_uteis": 107,
-            "taxa_di": 0.14028
+            "dias_corridos": 154,
+            "dias_uteis": 104,
+            "taxa_di": 0.13665
           },
           {
-            "dias_corridos": 158,
-            "dias_uteis": 108,
-            "taxa_di": 0.14031
+            "dias_corridos": 168,
+            "dias_uteis": 114,
+            "taxa_di": 0.13663
           },
           {
-            "dias_corridos": 161,
-            "dias_uteis": 109,
-            "taxa_di": 0.14035
+            "dias_corridos": 169,
+            "dias_uteis": 115,
+            "taxa_di": 0.13663
           },
           {
-            "dias_corridos": 175,
-            "dias_uteis": 119,
-            "taxa_di": 0.1409
-          },
-          {
-            "dias_corridos": 178,
-            "dias_uteis": 122,
-            "taxa_di": 0.14104
+            "dias_corridos": 171,
+            "dias_uteis": 117,
+            "taxa_di": 0.13662
           },
           {
             "dias_corridos": 182,
+            "dias_uteis": 123,
+            "taxa_di": 0.13661
+          },
+          {
+            "dias_corridos": 183,
             "dias_uteis": 124,
-            "taxa_di": 0.14114
+            "taxa_di": 0.13661
           },
           {
-            "dias_corridos": 189,
-            "dias_uteis": 128,
-            "taxa_di": 0.14132
+            "dias_corridos": 198,
+            "dias_uteis": 135,
+            "taxa_di": 0.13666
           },
           {
-            "dias_corridos": 190,
-            "dias_uteis": 129,
-            "taxa_di": 0.14136
-          },
-          {
-            "dias_corridos": 205,
-            "dias_uteis": 140,
-            "taxa_di": 0.14195
-          },
-          {
-            "dias_corridos": 207,
-            "dias_uteis": 142,
-            "taxa_di": 0.14205
+            "dias_corridos": 200,
+            "dias_uteis": 137,
+            "taxa_di": 0.13667
           },
           {
             "dias_corridos": 210,
             "dias_uteis": 143,
-            "taxa_di": 0.1421
+            "taxa_di": 0.13669
           },
           {
-            "dias_corridos": 217,
-            "dias_uteis": 148,
-            "taxa_di": 0.14233
+            "dias_corridos": 211,
+            "dias_uteis": 144,
+            "taxa_di": 0.13669
           },
           {
-            "dias_corridos": 218,
-            "dias_uteis": 149,
-            "taxa_di": 0.14237
+            "dias_corridos": 212,
+            "dias_uteis": 145,
+            "taxa_di": 0.1367
           },
           {
-            "dias_corridos": 219,
-            "dias_uteis": 150,
-            "taxa_di": 0.14242
+            "dias_corridos": 213,
+            "dias_uteis": 146,
+            "taxa_di": 0.1367
           },
           {
-            "dias_corridos": 220,
-            "dias_uteis": 151,
-            "taxa_di": 0.14246
+            "dias_corridos": 227,
+            "dias_uteis": 156,
+            "taxa_di": 0.13663
           },
           {
             "dias_corridos": 234,
             "dias_uteis": 161,
-            "taxa_di": 0.14285
+            "taxa_di": 0.1366
           },
           {
             "dias_corridos": 240,
             "dias_uteis": 165,
-            "taxa_di": 0.14299
+            "taxa_di": 0.13658
           },
           {
             "dias_corridos": 241,
             "dias_uteis": 166,
-            "taxa_di": 0.14302
+            "taxa_di": 0.13657
           },
           {
-            "dias_corridos": 248,
-            "dias_uteis": 171,
-            "taxa_di": 0.14319
+            "dias_corridos": 242,
+            "dias_uteis": 167,
+            "taxa_di": 0.13657
           },
           {
-            "dias_corridos": 249,
-            "dias_uteis": 172,
-            "taxa_di": 0.14322
+            "dias_corridos": 245,
+            "dias_uteis": 168,
+            "taxa_di": 0.13656
           },
           {
-            "dias_corridos": 252,
-            "dias_uteis": 173,
-            "taxa_di": 0.14325
+            "dias_corridos": 256,
+            "dias_uteis": 177,
+            "taxa_di": 0.13648
           },
           {
-            "dias_corridos": 263,
-            "dias_uteis": 182,
-            "taxa_di": 0.14357
+            "dias_corridos": 259,
+            "dias_uteis": 178,
+            "taxa_di": 0.13647
           },
           {
-            "dias_corridos": 266,
-            "dias_uteis": 183,
-            "taxa_di": 0.14361
-          },
-          {
-            "dias_corridos": 268,
-            "dias_uteis": 185,
-            "taxa_di": 0.14368
+            "dias_corridos": 261,
+            "dias_uteis": 180,
+            "taxa_di": 0.13645
           },
           {
             "dias_corridos": 270,
             "dias_uteis": 187,
-            "taxa_di": 0.14374
+            "taxa_di": 0.13639
           },
           {
-            "dias_corridos": 280,
-            "dias_uteis": 193,
-            "taxa_di": 0.14393
+            "dias_corridos": 273,
+            "dias_uteis": 188,
+            "taxa_di": 0.13639
           },
           {
-            "dias_corridos": 281,
-            "dias_uteis": 194,
-            "taxa_di": 0.14396
+            "dias_corridos": 274,
+            "dias_uteis": 189,
+            "taxa_di": 0.13638
           },
           {
-            "dias_corridos": 282,
-            "dias_uteis": 195,
-            "taxa_di": 0.14399
+            "dias_corridos": 275,
+            "dias_uteis": 190,
+            "taxa_di": 0.13637
+          },
+          {
+            "dias_corridos": 289,
+            "dias_uteis": 199,
+            "taxa_di": 0.13631
           },
           {
             "dias_corridos": 296,
             "dias_uteis": 204,
-            "taxa_di": 0.14433
+            "taxa_di": 0.13627
           },
           {
             "dias_corridos": 301,
             "dias_uteis": 207,
-            "taxa_di": 0.14443
+            "taxa_di": 0.13625
           },
           {
-            "dias_corridos": 303,
-            "dias_uteis": 209,
-            "taxa_di": 0.1445
+            "dias_corridos": 304,
+            "dias_uteis": 210,
+            "taxa_di": 0.13624
           },
           {
-            "dias_corridos": 311,
-            "dias_uteis": 215,
-            "taxa_di": 0.1447
+            "dias_corridos": 305,
+            "dias_uteis": 211,
+            "taxa_di": 0.13623
           },
           {
-            "dias_corridos": 312,
-            "dias_uteis": 216,
-            "taxa_di": 0.14473
+            "dias_corridos": 317,
+            "dias_uteis": 218,
+            "taxa_di": 0.13612
           },
           {
-            "dias_corridos": 324,
-            "dias_uteis": 223,
-            "taxa_di": 0.14493
-          },
-          {
-            "dias_corridos": 329,
-            "dias_uteis": 226,
-            "taxa_di": 0.14502
+            "dias_corridos": 322,
+            "dias_uteis": 221,
+            "taxa_di": 0.13607
           },
           {
             "dias_corridos": 330,
             "dias_uteis": 227,
-            "taxa_di": 0.14504
+            "taxa_di": 0.13599
           },
           {
-            "dias_corridos": 339,
-            "dias_uteis": 234,
-            "taxa_di": 0.14523
+            "dias_corridos": 332,
+            "dias_uteis": 229,
+            "taxa_di": 0.13596
           },
           {
-            "dias_corridos": 340,
-            "dias_uteis": 235,
-            "taxa_di": 0.14525
+            "dias_corridos": 333,
+            "dias_uteis": 230,
+            "taxa_di": 0.13594
           },
           {
-            "dias_corridos": 343,
-            "dias_uteis": 236,
-            "taxa_di": 0.14528
+            "dias_corridos": 336,
+            "dias_uteis": 231,
+            "taxa_di": 0.13593
           },
           {
-            "dias_corridos": 358,
-            "dias_uteis": 245,
-            "taxa_di": 0.1455
+            "dias_corridos": 351,
+            "dias_uteis": 240,
+            "taxa_di": 0.13585
+          },
+          {
+            "dias_corridos": 357,
+            "dias_uteis": 244,
+            "taxa_di": 0.13582
           },
           {
             "dias_corridos": 360,
             "dias_uteis": 247,
-            "taxa_di": 0.14555
+            "taxa_di": 0.1358
           },
           {
-            "dias_corridos": 364,
-            "dias_uteis": 249,
-            "taxa_di": 0.14559
+            "dias_corridos": 365,
+            "dias_uteis": 250,
+            "taxa_di": 0.13578
           },
           {
-            "dias_corridos": 372,
-            "dias_uteis": 255,
-            "taxa_di": 0.14573
+            "dias_corridos": 366,
+            "dias_uteis": 251,
+            "taxa_di": 0.13577
           },
           {
-            "dias_corridos": 373,
-            "dias_uteis": 256,
-            "taxa_di": 0.14575
+            "dias_corridos": 380,
+            "dias_uteis": 261,
+            "taxa_di": 0.1357
           },
           {
-            "dias_corridos": 387,
-            "dias_uteis": 266,
-            "taxa_di": 0.14603
+            "dias_corridos": 386,
+            "dias_uteis": 265,
+            "taxa_di": 0.13567
           },
           {
             "dias_corridos": 392,
             "dias_uteis": 269,
-            "taxa_di": 0.14611
+            "taxa_di": 0.13564
           },
           {
-            "dias_corridos": 393,
-            "dias_uteis": 270,
-            "taxa_di": 0.14614
+            "dias_corridos": 394,
+            "dias_uteis": 271,
+            "taxa_di": 0.13563
           },
           {
-            "dias_corridos": 401,
-            "dias_uteis": 276,
-            "taxa_di": 0.14629
+            "dias_corridos": 395,
+            "dias_uteis": 272,
+            "taxa_di": 0.13562
           },
           {
-            "dias_corridos": 402,
-            "dias_uteis": 277,
-            "taxa_di": 0.14632
+            "dias_corridos": 399,
+            "dias_uteis": 274,
+            "taxa_di": 0.13561
           },
           {
-            "dias_corridos": 406,
-            "dias_uteis": 279,
-            "taxa_di": 0.14637
+            "dias_corridos": 413,
+            "dias_uteis": 284,
+            "taxa_di": 0.13557
           },
           {
             "dias_corridos": 420,
             "dias_uteis": 289,
-            "taxa_di": 0.14665
+            "taxa_di": 0.13555
           },
           {
-            "dias_corridos": 434,
-            "dias_uteis": 299,
-            "taxa_di": 0.14691
+            "dias_corridos": 427,
+            "dias_uteis": 294,
+            "taxa_di": 0.13554
           },
           {
-            "dias_corridos": 449,
-            "dias_uteis": 310,
-            "taxa_di": 0.14718
+            "dias_corridos": 442,
+            "dias_uteis": 305,
+            "taxa_di": 0.1355
+          },
+          {
+            "dias_corridos": 443,
+            "dias_uteis": 306,
+            "taxa_di": 0.1355
           },
           {
             "dias_corridos": 450,
             "dias_uteis": 311,
-            "taxa_di": 0.14721
+            "taxa_di": 0.13548
           },
           {
-            "dias_corridos": 459,
-            "dias_uteis": 318,
-            "taxa_di": 0.14737
+            "dias_corridos": 452,
+            "dias_uteis": 313,
+            "taxa_di": 0.13548
           },
           {
-            "dias_corridos": 478,
-            "dias_uteis": 329,
-            "taxa_di": 0.14761
+            "dias_corridos": 471,
+            "dias_uteis": 324,
+            "taxa_di": 0.13544
+          },
+          {
+            "dias_corridos": 479,
+            "dias_uteis": 330,
+            "taxa_di": 0.13543
           },
           {
             "dias_corridos": 480,
             "dias_uteis": 331,
-            "taxa_di": 0.14765
+            "taxa_di": 0.13543
           },
           {
-            "dias_corridos": 486,
-            "dias_uteis": 335,
-            "taxa_di": 0.14773
+            "dias_corridos": 487,
+            "dias_uteis": 336,
+            "taxa_di": 0.13541
           },
           {
-            "dias_corridos": 494,
-            "dias_uteis": 341,
-            "taxa_di": 0.14785
+            "dias_corridos": 490,
+            "dias_uteis": 337,
+            "taxa_di": 0.13541
           },
           {
-            "dias_corridos": 497,
-            "dias_uteis": 342,
-            "taxa_di": 0.14787
-          },
-          {
-            "dias_corridos": 506,
-            "dias_uteis": 349,
-            "taxa_di": 0.14804
+            "dias_corridos": 499,
+            "dias_uteis": 344,
+            "taxa_di": 0.1354
           },
           {
             "dias_corridos": 511,
-            "dias_uteis": 351,
-            "taxa_di": 0.14808
+            "dias_uteis": 350,
+            "taxa_di": 0.13539
           },
           {
-            "dias_corridos": 521,
-            "dias_uteis": 358,
-            "taxa_di": 0.14824
+            "dias_corridos": 514,
+            "dias_uteis": 353,
+            "taxa_di": 0.13538
           },
           {
-            "dias_corridos": 539,
-            "dias_uteis": 369,
-            "taxa_di": 0.14847
+            "dias_corridos": 532,
+            "dias_uteis": 364,
+            "taxa_di": 0.13537
           },
           {
             "dias_corridos": 540,
             "dias_uteis": 370,
-            "taxa_di": 0.14849
+            "taxa_di": 0.13536
           },
           {
-            "dias_corridos": 556,
-            "dias_uteis": 382,
-            "taxa_di": 0.14873
+            "dias_corridos": 549,
+            "dias_uteis": 377,
+            "taxa_di": 0.13535
+          },
+          {
+            "dias_corridos": 562,
+            "dias_uteis": 386,
+            "taxa_di": 0.13534
           },
           {
             "dias_corridos": 569,
+            "dias_uteis": 390,
+            "taxa_di": 0.13533
+          },
+          {
+            "dias_corridos": 570,
             "dias_uteis": 391,
-            "taxa_di": 0.1489
+            "taxa_di": 0.13533
           },
           {
-            "dias_corridos": 571,
-            "dias_uteis": 392,
-            "taxa_di": 0.14892
+            "dias_corridos": 581,
+            "dias_uteis": 398,
+            "taxa_di": 0.13532
           },
           {
-            "dias_corridos": 576,
-            "dias_uteis": 395,
-            "taxa_di": 0.14898
-          },
-          {
-            "dias_corridos": 588,
-            "dias_uteis": 403,
-            "taxa_di": 0.14912
+            "dias_corridos": 599,
+            "dias_uteis": 412,
+            "taxa_di": 0.13537
           },
           {
             "dias_corridos": 602,
             "dias_uteis": 413,
-            "taxa_di": 0.14928
+            "taxa_di": 0.13537
+          },
+          {
+            "dias_corridos": 624,
+            "dias_uteis": 429,
+            "taxa_di": 0.13542
+          },
+          {
+            "dias_corridos": 625,
+            "dias_uteis": 430,
+            "taxa_di": 0.13542
           },
           {
             "dias_corridos": 630,
             "dias_uteis": 433,
-            "taxa_di": 0.14959
+            "taxa_di": 0.13543
           },
           {
-            "dias_corridos": 631,
-            "dias_uteis": 434,
-            "taxa_di": 0.1496
-          },
-          {
-            "dias_corridos": 632,
-            "dias_uteis": 435,
-            "taxa_di": 0.14961
-          },
-          {
-            "dias_corridos": 648,
-            "dias_uteis": 447,
-            "taxa_di": 0.14978
+            "dias_corridos": 641,
+            "dias_uteis": 442,
+            "taxa_di": 0.13546
           },
           {
             "dias_corridos": 660,
             "dias_uteis": 454,
-            "taxa_di": 0.14987
+            "taxa_di": 0.13549
           },
           {
-            "dias_corridos": 667,
-            "dias_uteis": 459,
-            "taxa_di": 0.14994
+            "dias_corridos": 661,
+            "dias_uteis": 455,
+            "taxa_di": 0.13549
           },
           {
-            "dias_corridos": 679,
-            "dias_uteis": 467,
-            "taxa_di": 0.15004
+            "dias_corridos": 672,
+            "dias_uteis": 462,
+            "taxa_di": 0.13551
+          },
+          {
+            "dias_corridos": 688,
+            "dias_uteis": 473,
+            "taxa_di": 0.13539
           },
           {
             "dias_corridos": 690,
             "dias_uteis": 475,
-            "taxa_di": 0.15011
+            "taxa_di": 0.13537
           },
           {
-            "dias_corridos": 695,
-            "dias_uteis": 478,
-            "taxa_di": 0.15014
+            "dias_corridos": 702,
+            "dias_uteis": 483,
+            "taxa_di": 0.13529
           },
           {
-            "dias_corridos": 709,
-            "dias_uteis": 488,
-            "taxa_di": 0.15022
+            "dias_corridos": 717,
+            "dias_uteis": 492,
+            "taxa_di": 0.13539
           },
           {
-            "dias_corridos": 721,
-            "dias_uteis": 495,
-            "taxa_di": 0.1503
+            "dias_corridos": 722,
+            "dias_uteis": 494,
+            "taxa_di": 0.13541
           },
           {
-            "dias_corridos": 724,
-            "dias_uteis": 497,
-            "taxa_di": 0.15033
+            "dias_corridos": 732,
+            "dias_uteis": 502,
+            "taxa_di": 0.13549
           },
           {
-            "dias_corridos": 739,
-            "dias_uteis": 507,
-            "taxa_di": 0.15044
+            "dias_corridos": 744,
+            "dias_uteis": 510,
+            "taxa_di": 0.13551
           },
           {
             "dias_corridos": 750,
             "dias_uteis": 514,
-            "taxa_di": 0.15056
+            "taxa_di": 0.13551
           },
           {
             "dias_corridos": 751,
             "dias_uteis": 515,
-            "taxa_di": 0.15058
+            "taxa_di": 0.13552
           },
           {
-            "dias_corridos": 758,
-            "dias_uteis": 520,
-            "taxa_di": 0.15066
-          },
-          {
-            "dias_corridos": 771,
-            "dias_uteis": 527,
-            "taxa_di": 0.15077
+            "dias_corridos": 764,
+            "dias_uteis": 522,
+            "taxa_di": 0.13553
           },
           {
             "dias_corridos": 780,
             "dias_uteis": 534,
-            "taxa_di": 0.15084
+            "taxa_di": 0.13567
           },
           {
-            "dias_corridos": 814,
-            "dias_uteis": 556,
-            "taxa_di": 0.15107
+            "dias_corridos": 807,
+            "dias_uteis": 551,
+            "taxa_di": 0.13585
           },
           {
-            "dias_corridos": 815,
-            "dias_uteis": 557,
-            "taxa_di": 0.15108
+            "dias_corridos": 808,
+            "dias_uteis": 552,
+            "taxa_di": 0.13586
+          },
+          {
+            "dias_corridos": 812,
+            "dias_uteis": 554,
+            "taxa_di": 0.13588
           },
           {
             "dias_corridos": 840,
             "dias_uteis": 574,
-            "taxa_di": 0.15124
+            "taxa_di": 0.13608
           },
           {
-            "dias_corridos": 861,
-            "dias_uteis": 588,
-            "taxa_di": 0.15136
+            "dias_corridos": 854,
+            "dias_uteis": 583,
+            "taxa_di": 0.13617
           },
           {
             "dias_corridos": 870,
             "dias_uteis": 595,
-            "taxa_di": 0.15143
+            "taxa_di": 0.13623
+          },
+          {
+            "dias_corridos": 897,
+            "dias_uteis": 613,
+            "taxa_di": 0.13632
           },
           {
             "dias_corridos": 900,
             "dias_uteis": 616,
-            "taxa_di": 0.15162
-          },
-          {
-            "dias_corridos": 904,
-            "dias_uteis": 618,
-            "taxa_di": 0.15164
+            "taxa_di": 0.13633
           },
           {
             "dias_corridos": 931,
             "dias_uteis": 636,
-            "taxa_di": 0.1518
+            "taxa_di": 0.13642
           },
           {
-            "dias_corridos": 952,
-            "dias_uteis": 651,
-            "taxa_di": 0.15192
+            "dias_corridos": 945,
+            "dias_uteis": 646,
+            "taxa_di": 0.13646
           },
           {
             "dias_corridos": 960,
             "dias_uteis": 657,
-            "taxa_di": 0.15194
+            "taxa_di": 0.13656
           },
           {
-            "dias_corridos": 982,
-            "dias_uteis": 673,
-            "taxa_di": 0.15198
+            "dias_corridos": 975,
+            "dias_uteis": 668,
+            "taxa_di": 0.13665
+          },
+          {
+            "dias_corridos": 989,
+            "dias_uteis": 678,
+            "taxa_di": 0.13674
           },
           {
             "dias_corridos": 990,
             "dias_uteis": 679,
-            "taxa_di": 0.15199
-          },
-          {
-            "dias_corridos": 996,
-            "dias_uteis": 683,
-            "taxa_di": 0.152
+            "taxa_di": 0.13675
           },
           {
             "dias_corridos": 1022,
             "dias_uteis": 700,
-            "taxa_di": 0.15205
+            "taxa_di": 0.13691
           },
           {
-            "dias_corridos": 1043,
-            "dias_uteis": 715,
-            "taxa_di": 0.15208
+            "dias_corridos": 1036,
+            "dias_uteis": 710,
+            "taxa_di": 0.13699
           },
           {
             "dias_corridos": 1050,
-            "dias_uteis": 720,
-            "taxa_di": 0.15208
+            "dias_uteis": 719,
+            "taxa_di": 0.13706
           },
           {
-            "dias_corridos": 1074,
-            "dias_uteis": 737,
-            "taxa_di": 0.15208
+            "dias_corridos": 1067,
+            "dias_uteis": 732,
+            "taxa_di": 0.13715
           },
           {
             "dias_corridos": 1080,
             "dias_uteis": 740,
-            "taxa_di": 0.15209
+            "taxa_di": 0.13712
           },
           {
-            "dias_corridos": 1089,
-            "dias_uteis": 746,
-            "taxa_di": 0.15212
+            "dias_corridos": 1082,
+            "dias_uteis": 741,
+            "taxa_di": 0.13712
           },
           {
-            "dias_corridos": 1106,
-            "dias_uteis": 756,
-            "taxa_di": 0.15217
+            "dias_corridos": 1099,
+            "dias_uteis": 751,
+            "taxa_di": 0.13709
           },
           {
             "dias_corridos": 1110,
             "dias_uteis": 760,
-            "taxa_di": 0.1522
+            "taxa_di": 0.13709
           },
           {
-            "dias_corridos": 1136,
-            "dias_uteis": 776,
-            "taxa_di": 0.1523
+            "dias_corridos": 1129,
+            "dias_uteis": 771,
+            "taxa_di": 0.13708
           },
           {
             "dias_corridos": 1141,
             "dias_uteis": 779,
-            "taxa_di": 0.1523
+            "taxa_di": 0.13712
           },
           {
             "dias_corridos": 1170,
             "dias_uteis": 800,
-            "taxa_di": 0.15232
+            "taxa_di": 0.13723
           },
           {
-            "dias_corridos": 1180,
-            "dias_uteis": 808,
-            "taxa_di": 0.15233
+            "dias_corridos": 1173,
+            "dias_uteis": 803,
+            "taxa_di": 0.13725
           },
           {
             "dias_corridos": 1200,
             "dias_uteis": 820,
-            "taxa_di": 0.15234
+            "taxa_di": 0.13733
           },
           {
-            "dias_corridos": 1225,
-            "dias_uteis": 837,
-            "taxa_di": 0.15236
+            "dias_corridos": 1218,
+            "dias_uteis": 832,
+            "taxa_di": 0.13739
           },
           {
-            "dias_corridos": 1269,
-            "dias_uteis": 867,
-            "taxa_di": 0.15248
+            "dias_corridos": 1262,
+            "dias_uteis": 862,
+            "taxa_di": 0.13758
           },
           {
-            "dias_corridos": 1316,
-            "dias_uteis": 899,
-            "taxa_di": 0.1526
+            "dias_corridos": 1309,
+            "dias_uteis": 894,
+            "taxa_di": 0.13776
           },
           {
-            "dias_corridos": 1361,
-            "dias_uteis": 932,
-            "taxa_di": 0.15264
+            "dias_corridos": 1354,
+            "dias_uteis": 927,
+            "taxa_di": 0.13785
           },
           {
-            "dias_corridos": 1395,
-            "dias_uteis": 956,
-            "taxa_di": 0.15267
+            "dias_corridos": 1388,
+            "dias_uteis": 951,
+            "taxa_di": 0.13791
           },
           {
-            "dias_corridos": 1408,
-            "dias_uteis": 965,
-            "taxa_di": 0.15268
+            "dias_corridos": 1401,
+            "dias_uteis": 960,
+            "taxa_di": 0.13793
           },
           {
             "dias_corridos": 1442,
             "dias_uteis": 989,
-            "taxa_di": 0.15276
+            "taxa_di": 0.13807
           },
           {
-            "dias_corridos": 1456,
-            "dias_uteis": 998,
-            "taxa_di": 0.15279
+            "dias_corridos": 1449,
+            "dias_uteis": 993,
+            "taxa_di": 0.13809
           },
           {
-            "dias_corridos": 1486,
-            "dias_uteis": 1019,
-            "taxa_di": 0.15286
+            "dias_corridos": 1479,
+            "dias_uteis": 1014,
+            "taxa_di": 0.13818
           },
           {
-            "dias_corridos": 1501,
-            "dias_uteis": 1028,
-            "taxa_di": 0.15289
+            "dias_corridos": 1494,
+            "dias_uteis": 1023,
+            "taxa_di": 0.13822
           },
           {
-            "dias_corridos": 1547,
-            "dias_uteis": 1060,
-            "taxa_di": 0.15286
+            "dias_corridos": 1540,
+            "dias_uteis": 1055,
+            "taxa_di": 0.13828
           },
           {
-            "dias_corridos": 1577,
-            "dias_uteis": 1080,
-            "taxa_di": 0.15285
+            "dias_corridos": 1570,
+            "dias_uteis": 1075,
+            "taxa_di": 0.13832
           },
           {
-            "dias_corridos": 1590,
-            "dias_uteis": 1089,
-            "taxa_di": 0.15284
+            "dias_corridos": 1583,
+            "dias_uteis": 1084,
+            "taxa_di": 0.13834
           },
           {
-            "dias_corridos": 1634,
-            "dias_uteis": 1118,
-            "taxa_di": 0.15295
+            "dias_corridos": 1627,
+            "dias_uteis": 1113,
+            "taxa_di": 0.13851
           },
           {
-            "dias_corridos": 1652,
-            "dias_uteis": 1130,
-            "taxa_di": 0.15299
+            "dias_corridos": 1645,
+            "dias_uteis": 1125,
+            "taxa_di": 0.13858
           },
           {
-            "dias_corridos": 1668,
-            "dias_uteis": 1141,
-            "taxa_di": 0.15303
+            "dias_corridos": 1661,
+            "dias_uteis": 1136,
+            "taxa_di": 0.13864
           },
           {
-            "dias_corridos": 1681,
-            "dias_uteis": 1150,
-            "taxa_di": 0.15306
+            "dias_corridos": 1674,
+            "dias_uteis": 1145,
+            "taxa_di": 0.13869
           },
           {
-            "dias_corridos": 1726,
-            "dias_uteis": 1183,
-            "taxa_di": 0.1531
+            "dias_corridos": 1719,
+            "dias_uteis": 1178,
+            "taxa_di": 0.13881
           },
           {
-            "dias_corridos": 1743,
-            "dias_uteis": 1194,
-            "taxa_di": 0.15311
+            "dias_corridos": 1736,
+            "dias_uteis": 1189,
+            "taxa_di": 0.13885
           },
           {
-            "dias_corridos": 1759,
-            "dias_uteis": 1206,
-            "taxa_di": 0.15313
+            "dias_corridos": 1752,
+            "dias_uteis": 1201,
+            "taxa_di": 0.13889
           },
           {
-            "dias_corridos": 1773,
-            "dias_uteis": 1216,
-            "taxa_di": 0.15314
+            "dias_corridos": 1766,
+            "dias_uteis": 1211,
+            "taxa_di": 0.13892
           },
           {
             "dias_corridos": 1800,
             "dias_uteis": 1235,
-            "taxa_di": 0.15323
+            "taxa_di": 0.13908
           },
           {
-            "dias_corridos": 1820,
-            "dias_uteis": 1249,
-            "taxa_di": 0.15329
+            "dias_corridos": 1813,
+            "dias_uteis": 1244,
+            "taxa_di": 0.13914
           },
           {
-            "dias_corridos": 1834,
-            "dias_uteis": 1258,
-            "taxa_di": 0.15333
+            "dias_corridos": 1827,
+            "dias_uteis": 1253,
+            "taxa_di": 0.1392
           },
           {
-            "dias_corridos": 1850,
-            "dias_uteis": 1270,
-            "taxa_di": 0.15338
+            "dias_corridos": 1843,
+            "dias_uteis": 1265,
+            "taxa_di": 0.13928
           },
           {
-            "dias_corridos": 1866,
-            "dias_uteis": 1280,
-            "taxa_di": 0.15342
+            "dias_corridos": 1859,
+            "dias_uteis": 1275,
+            "taxa_di": 0.13934
           },
           {
-            "dias_corridos": 1911,
-            "dias_uteis": 1309,
-            "taxa_di": 0.15346
+            "dias_corridos": 1904,
+            "dias_uteis": 1304,
+            "taxa_di": 0.13945
           },
           {
-            "dias_corridos": 2002,
-            "dias_uteis": 1372,
-            "taxa_di": 0.15354
+            "dias_corridos": 1995,
+            "dias_uteis": 1367,
+            "taxa_di": 0.13967
           },
           {
-            "dias_corridos": 2093,
-            "dias_uteis": 1436,
-            "taxa_di": 0.15361
+            "dias_corridos": 2086,
+            "dias_uteis": 1431,
+            "taxa_di": 0.13988
           },
           {
             "dias_corridos": 2160,
             "dias_uteis": 1483,
-            "taxa_di": 0.15366
+            "taxa_di": 0.14003
           },
           {
-            "dias_corridos": 2185,
-            "dias_uteis": 1498,
-            "taxa_di": 0.15368
+            "dias_corridos": 2178,
+            "dias_uteis": 1493,
+            "taxa_di": 0.14006
           },
           {
-            "dias_corridos": 2233,
-            "dias_uteis": 1532,
-            "taxa_di": 0.15371
+            "dias_corridos": 2226,
+            "dias_uteis": 1527,
+            "taxa_di": 0.14015
           },
           {
-            "dias_corridos": 2276,
-            "dias_uteis": 1563,
-            "taxa_di": 0.15371
+            "dias_corridos": 2269,
+            "dias_uteis": 1558,
+            "taxa_di": 0.1402
           },
           {
-            "dias_corridos": 2366,
-            "dias_uteis": 1623,
-            "taxa_di": 0.1537
+            "dias_corridos": 2359,
+            "dias_uteis": 1618,
+            "taxa_di": 0.14028
           },
           {
-            "dias_corridos": 2457,
-            "dias_uteis": 1687,
-            "taxa_di": 0.15369
+            "dias_corridos": 2450,
+            "dias_uteis": 1682,
+            "taxa_di": 0.14037
           },
           {
             "dias_corridos": 2520,
             "dias_uteis": 1730,
-            "taxa_di": 0.15369
+            "taxa_di": 0.14042
           },
           {
-            "dias_corridos": 2550,
-            "dias_uteis": 1750,
-            "taxa_di": 0.15368
+            "dias_corridos": 2543,
+            "dias_uteis": 1745,
+            "taxa_di": 0.14044
           },
           {
-            "dias_corridos": 2597,
-            "dias_uteis": 1783,
-            "taxa_di": 0.15368
+            "dias_corridos": 2590,
+            "dias_uteis": 1778,
+            "taxa_di": 0.14048
           },
           {
-            "dias_corridos": 2641,
-            "dias_uteis": 1815,
-            "taxa_di": 0.15365
+            "dias_corridos": 2634,
+            "dias_uteis": 1810,
+            "taxa_di": 0.14052
           },
           {
-            "dias_corridos": 2730,
-            "dias_uteis": 1873,
-            "taxa_di": 0.15359
+            "dias_corridos": 2723,
+            "dias_uteis": 1868,
+            "taxa_di": 0.14059
           },
           {
-            "dias_corridos": 2822,
-            "dias_uteis": 1938,
-            "taxa_di": 0.15354
+            "dias_corridos": 2815,
+            "dias_uteis": 1933,
+            "taxa_di": 0.14066
           },
           {
-            "dias_corridos": 2881,
-            "dias_uteis": 1979,
-            "taxa_di": 0.1535
+            "dias_corridos": 2880,
+            "dias_uteis": 1978,
+            "taxa_di": 0.1407
           },
           {
-            "dias_corridos": 2915,
-            "dias_uteis": 2001,
-            "taxa_di": 0.15348
+            "dias_corridos": 2908,
+            "dias_uteis": 1996,
+            "taxa_di": 0.14072
           },
           {
-            "dias_corridos": 2962,
-            "dias_uteis": 2031,
-            "taxa_di": 0.15346
+            "dias_corridos": 2955,
+            "dias_uteis": 2026,
+            "taxa_di": 0.14075
           },
           {
-            "dias_corridos": 3006,
-            "dias_uteis": 2061,
-            "taxa_di": 0.1534
+            "dias_corridos": 2999,
+            "dias_uteis": 2056,
+            "taxa_di": 0.14074
           },
           {
-            "dias_corridos": 3095,
-            "dias_uteis": 2122,
-            "taxa_di": 0.15328
+            "dias_corridos": 3088,
+            "dias_uteis": 2117,
+            "taxa_di": 0.14071
           },
           {
-            "dias_corridos": 3187,
-            "dias_uteis": 2187,
-            "taxa_di": 0.15316
+            "dias_corridos": 3180,
+            "dias_uteis": 2182,
+            "taxa_di": 0.14068
           },
           {
             "dias_corridos": 3241,
-            "dias_uteis": 2224,
-            "taxa_di": 0.15309
+            "dias_uteis": 2223,
+            "taxa_di": 0.14066
           },
           {
-            "dias_corridos": 3280,
-            "dias_uteis": 2250,
-            "taxa_di": 0.15305
+            "dias_corridos": 3273,
+            "dias_uteis": 2245,
+            "taxa_di": 0.14065
           },
           {
-            "dias_corridos": 3327,
-            "dias_uteis": 2280,
-            "taxa_di": 0.153
+            "dias_corridos": 3320,
+            "dias_uteis": 2275,
+            "taxa_di": 0.14064
           },
           {
-            "dias_corridos": 3371,
-            "dias_uteis": 2312,
-            "taxa_di": 0.15299
+            "dias_corridos": 3364,
+            "dias_uteis": 2307,
+            "taxa_di": 0.14064
           },
           {
-            "dias_corridos": 3461,
-            "dias_uteis": 2371,
-            "taxa_di": 0.15298
+            "dias_corridos": 3454,
+            "dias_uteis": 2366,
+            "taxa_di": 0.14065
           },
           {
-            "dias_corridos": 3553,
-            "dias_uteis": 2436,
-            "taxa_di": 0.15297
+            "dias_corridos": 3546,
+            "dias_uteis": 2431,
+            "taxa_di": 0.14066
           },
           {
             "dias_corridos": 3600,
             "dias_uteis": 2469,
-            "taxa_di": 0.15297
+            "taxa_di": 0.14066
           },
           {
-            "dias_corridos": 3647,
-            "dias_uteis": 2502,
-            "taxa_di": 0.15296
+            "dias_corridos": 3640,
+            "dias_uteis": 2497,
+            "taxa_di": 0.14067
           },
           {
-            "dias_corridos": 3693,
-            "dias_uteis": 2533,
-            "taxa_di": 0.15296
+            "dias_corridos": 3686,
+            "dias_uteis": 2528,
+            "taxa_di": 0.14067
           },
           {
-            "dias_corridos": 3740,
-            "dias_uteis": 2564,
-            "taxa_di": 0.15292
+            "dias_corridos": 3733,
+            "dias_uteis": 2559,
+            "taxa_di": 0.14064
           },
           {
-            "dias_corridos": 3826,
-            "dias_uteis": 2623,
-            "taxa_di": 0.15286
+            "dias_corridos": 3819,
+            "dias_uteis": 2618,
+            "taxa_di": 0.1406
           },
           {
-            "dias_corridos": 3920,
-            "dias_uteis": 2688,
-            "taxa_di": 0.15279
+            "dias_corridos": 3913,
+            "dias_uteis": 2683,
+            "taxa_di": 0.14055
           },
           {
             "dias_corridos": 3962,
             "dias_uteis": 2717,
-            "taxa_di": 0.15276
+            "taxa_di": 0.14052
           },
           {
-            "dias_corridos": 4011,
-            "dias_uteis": 2750,
-            "taxa_di": 0.15272
+            "dias_corridos": 4004,
+            "dias_uteis": 2745,
+            "taxa_di": 0.1405
           },
           {
-            "dias_corridos": 4060,
-            "dias_uteis": 2782,
-            "taxa_di": 0.15269
+            "dias_corridos": 4053,
+            "dias_uteis": 2777,
+            "taxa_di": 0.14048
           },
           {
-            "dias_corridos": 4102,
-            "dias_uteis": 2812,
-            "taxa_di": 0.15265
+            "dias_corridos": 4095,
+            "dias_uteis": 2807,
+            "taxa_di": 0.14044
           },
           {
-            "dias_corridos": 4193,
-            "dias_uteis": 2873,
-            "taxa_di": 0.15258
+            "dias_corridos": 4186,
+            "dias_uteis": 2868,
+            "taxa_di": 0.14037
           },
           {
-            "dias_corridos": 4284,
-            "dias_uteis": 2937,
-            "taxa_di": 0.1525
+            "dias_corridos": 4277,
+            "dias_uteis": 2932,
+            "taxa_di": 0.14029
           },
           {
             "dias_corridos": 4320,
             "dias_uteis": 2962,
-            "taxa_di": 0.15247
+            "taxa_di": 0.14025
           },
           {
-            "dias_corridos": 4376,
-            "dias_uteis": 2999,
-            "taxa_di": 0.15243
+            "dias_corridos": 4369,
+            "dias_uteis": 2994,
+            "taxa_di": 0.14022
           },
           {
-            "dias_corridos": 4424,
-            "dias_uteis": 3033,
-            "taxa_di": 0.15239
+            "dias_corridos": 4417,
+            "dias_uteis": 3028,
+            "taxa_di": 0.14018
           },
           {
-            "dias_corridos": 4467,
-            "dias_uteis": 3064,
-            "taxa_di": 0.15237
+            "dias_corridos": 4460,
+            "dias_uteis": 3059,
+            "taxa_di": 0.14016
           },
           {
-            "dias_corridos": 4557,
-            "dias_uteis": 3124,
-            "taxa_di": 0.15232
+            "dias_corridos": 4550,
+            "dias_uteis": 3119,
+            "taxa_di": 0.14011
           },
           {
-            "dias_corridos": 4648,
-            "dias_uteis": 3188,
-            "taxa_di": 0.15228
+            "dias_corridos": 4641,
+            "dias_uteis": 3183,
+            "taxa_di": 0.14007
           },
           {
             "dias_corridos": 4680,
             "dias_uteis": 3211,
-            "taxa_di": 0.15226
+            "taxa_di": 0.14005
           },
           {
-            "dias_corridos": 4741,
-            "dias_uteis": 3251,
-            "taxa_di": 0.15223
+            "dias_corridos": 4734,
+            "dias_uteis": 3246,
+            "taxa_di": 0.14002
           },
           {
-            "dias_corridos": 4788,
-            "dias_uteis": 3284,
-            "taxa_di": 0.15221
+            "dias_corridos": 4781,
+            "dias_uteis": 3279,
+            "taxa_di": 0.14
           },
           {
-            "dias_corridos": 4832,
-            "dias_uteis": 3314,
-            "taxa_di": 0.1522
+            "dias_corridos": 4825,
+            "dias_uteis": 3309,
+            "taxa_di": 0.13999
           },
           {
-            "dias_corridos": 4922,
-            "dias_uteis": 3376,
-            "taxa_di": 0.15218
+            "dias_corridos": 4915,
+            "dias_uteis": 3371,
+            "taxa_di": 0.13997
           },
           {
-            "dias_corridos": 5014,
-            "dias_uteis": 3441,
-            "taxa_di": 0.15215
+            "dias_corridos": 5007,
+            "dias_uteis": 3436,
+            "taxa_di": 0.13994
           },
           {
             "dias_corridos": 5040,
             "dias_uteis": 3458,
-            "taxa_di": 0.15215
+            "taxa_di": 0.13993
           },
           {
-            "dias_corridos": 5107,
-            "dias_uteis": 3504,
-            "taxa_di": 0.15213
+            "dias_corridos": 5100,
+            "dias_uteis": 3499,
+            "taxa_di": 0.13992
           },
           {
-            "dias_corridos": 5154,
-            "dias_uteis": 3534,
-            "taxa_di": 0.15212
+            "dias_corridos": 5147,
+            "dias_uteis": 3529,
+            "taxa_di": 0.13991
           },
           {
-            "dias_corridos": 5198,
-            "dias_uteis": 3566,
-            "taxa_di": 0.15211
+            "dias_corridos": 5191,
+            "dias_uteis": 3561,
+            "taxa_di": 0.1399
           },
           {
-            "dias_corridos": 5287,
-            "dias_uteis": 3625,
-            "taxa_di": 0.15209
+            "dias_corridos": 5280,
+            "dias_uteis": 3620,
+            "taxa_di": 0.13988
           },
           {
-            "dias_corridos": 5379,
-            "dias_uteis": 3690,
-            "taxa_di": 0.15207
+            "dias_corridos": 5372,
+            "dias_uteis": 3685,
+            "taxa_di": 0.13986
           },
           {
             "dias_corridos": 5400,
             "dias_uteis": 3705,
-            "taxa_di": 0.15207
+            "taxa_di": 0.13985
           },
           {
-            "dias_corridos": 5474,
-            "dias_uteis": 3756,
-            "taxa_di": 0.15205
+            "dias_corridos": 5467,
+            "dias_uteis": 3751,
+            "taxa_di": 0.13984
           },
           {
-            "dias_corridos": 5567,
-            "dias_uteis": 3818,
-            "taxa_di": 0.15203
+            "dias_corridos": 5560,
+            "dias_uteis": 3813,
+            "taxa_di": 0.13982
           },
           {
             "dias_corridos": 5580,
             "dias_uteis": 3827,
-            "taxa_di": 0.15203
+            "taxa_di": 0.13982
           },
           {
-            "dias_corridos": 5652,
-            "dias_uteis": 3876,
-            "taxa_di": 0.15202
+            "dias_corridos": 5645,
+            "dias_uteis": 3871,
+            "taxa_di": 0.13981
           },
           {
-            "dias_corridos": 5744,
-            "dias_uteis": 3941,
-            "taxa_di": 0.152
+            "dias_corridos": 5737,
+            "dias_uteis": 3936,
+            "taxa_di": 0.13979
           },
           {
-            "dias_corridos": 5838,
-            "dias_uteis": 4007,
-            "taxa_di": 0.15198
+            "dias_corridos": 5831,
+            "dias_uteis": 4002,
+            "taxa_di": 0.13977
           },
           {
-            "dias_corridos": 5929,
-            "dias_uteis": 4067,
-            "taxa_di": 0.15197
+            "dias_corridos": 5922,
+            "dias_uteis": 4062,
+            "taxa_di": 0.13976
           },
           {
-            "dias_corridos": 6017,
-            "dias_uteis": 4128,
-            "taxa_di": 0.15195
+            "dias_corridos": 6010,
+            "dias_uteis": 4123,
+            "taxa_di": 0.13974
           },
           {
-            "dias_corridos": 6111,
-            "dias_uteis": 4193,
-            "taxa_di": 0.15193
+            "dias_corridos": 6104,
+            "dias_uteis": 4188,
+            "taxa_di": 0.13972
           },
           {
-            "dias_corridos": 6202,
-            "dias_uteis": 4255,
-            "taxa_di": 0.15192
+            "dias_corridos": 6195,
+            "dias_uteis": 4250,
+            "taxa_di": 0.13971
           },
           {
-            "dias_corridos": 6293,
-            "dias_uteis": 4317,
-            "taxa_di": 0.15191
+            "dias_corridos": 6286,
+            "dias_uteis": 4312,
+            "taxa_di": 0.1397
           },
           {
-            "dias_corridos": 6384,
-            "dias_uteis": 4378,
-            "taxa_di": 0.15189
+            "dias_corridos": 6377,
+            "dias_uteis": 4373,
+            "taxa_di": 0.13968
           },
           {
-            "dias_corridos": 6475,
-            "dias_uteis": 4442,
-            "taxa_di": 0.15188
+            "dias_corridos": 6468,
+            "dias_uteis": 4437,
+            "taxa_di": 0.13967
           },
           {
-            "dias_corridos": 6568,
-            "dias_uteis": 4505,
-            "taxa_di": 0.15187
+            "dias_corridos": 6561,
+            "dias_uteis": 4500,
+            "taxa_di": 0.13966
           },
           {
-            "dias_corridos": 6659,
-            "dias_uteis": 4570,
-            "taxa_di": 0.15185
+            "dias_corridos": 6652,
+            "dias_uteis": 4565,
+            "taxa_di": 0.13964
           },
           {
-            "dias_corridos": 6748,
-            "dias_uteis": 4628,
-            "taxa_di": 0.15184
+            "dias_corridos": 6741,
+            "dias_uteis": 4623,
+            "taxa_di": 0.13963
           },
           {
-            "dias_corridos": 6840,
-            "dias_uteis": 4693,
-            "taxa_di": 0.15183
+            "dias_corridos": 6833,
+            "dias_uteis": 4688,
+            "taxa_di": 0.13962
           },
           {
-            "dias_corridos": 7024,
-            "dias_uteis": 4816,
-            "taxa_di": 0.15181
+            "dias_corridos": 7017,
+            "dias_uteis": 4811,
+            "taxa_di": 0.1396
+          },
+          {
+            "dias_corridos": 7198,
+            "dias_uteis": 4937,
+            "taxa_di": 0.13957
           },
           {
             "dias_corridos": 7200,
             "dias_uteis": 4939,
-            "taxa_di": 0.15178
+            "taxa_di": 0.13957
           },
           {
-            "dias_corridos": 7205,
-            "dias_uteis": 4942,
-            "taxa_di": 0.15178
+            "dias_corridos": 7382,
+            "dias_uteis": 5062,
+            "taxa_di": 0.13955
           },
           {
-            "dias_corridos": 7389,
-            "dias_uteis": 5067,
-            "taxa_di": 0.15176
+            "dias_corridos": 7563,
+            "dias_uteis": 5186,
+            "taxa_di": 0.13953
           },
           {
-            "dias_corridos": 7570,
-            "dias_uteis": 5191,
-            "taxa_di": 0.15174
+            "dias_corridos": 7751,
+            "dias_uteis": 5314,
+            "taxa_di": 0.13951
           },
           {
-            "dias_corridos": 7758,
-            "dias_uteis": 5319,
-            "taxa_di": 0.15172
+            "dias_corridos": 7931,
+            "dias_uteis": 5438,
+            "taxa_di": 0.1395
           },
           {
-            "dias_corridos": 7938,
-            "dias_uteis": 5443,
-            "taxa_di": 0.15171
+            "dias_corridos": 8113,
+            "dias_uteis": 5562,
+            "taxa_di": 0.13948
           },
           {
-            "dias_corridos": 8120,
-            "dias_uteis": 5567,
-            "taxa_di": 0.15169
+            "dias_corridos": 8295,
+            "dias_uteis": 5687,
+            "taxa_di": 0.13946
           },
           {
-            "dias_corridos": 8302,
-            "dias_uteis": 5692,
-            "taxa_di": 0.15167
+            "dias_corridos": 8478,
+            "dias_uteis": 5814,
+            "taxa_di": 0.13945
           },
           {
-            "dias_corridos": 8485,
-            "dias_uteis": 5819,
-            "taxa_di": 0.15166
-          },
-          {
-            "dias_corridos": 8666,
-            "dias_uteis": 5943,
-            "taxa_di": 0.15164
+            "dias_corridos": 8659,
+            "dias_uteis": 5938,
+            "taxa_di": 0.13943
           },
           {
             "dias_corridos": 9002,
             "dias_uteis": 6173,
-            "taxa_di": 0.15161
+            "taxa_di": 0.1394
           },
           {
-            "dias_corridos": 10402,
-            "dias_uteis": 7132,
-            "taxa_di": 0.15152
+            "dias_corridos": 10395,
+            "dias_uteis": 7127,
+            "taxa_di": 0.13931
           },
           {
             "dias_corridos": 10801,
             "dias_uteis": 7406,
-            "taxa_di": 0.1515
+            "taxa_di": 0.13929
           },
           {
-            "dias_corridos": 12320,
-            "dias_uteis": 8449,
-            "taxa_di": 0.15143
+            "dias_corridos": 12313,
+            "dias_uteis": 8444,
+            "taxa_di": 0.13922
           }
         ]
       },
       "1 semana": {
-        "data": "2026-11-16",
+        "data": "2026-11-24",
         "pontos": [
           {
             "dias_corridos": 1,
@@ -1647,2787 +1642,2792 @@
           {
             "dias_corridos": 2,
             "dias_uteis": 2,
-            "taxa_di": 0.13651
+            "taxa_di": 0.1365
           },
           {
             "dias_corridos": 3,
             "dias_uteis": 3,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 7,
-            "dias_uteis": 4,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 10,
-            "dias_uteis": 7,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 11,
-            "dias_uteis": 8,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 14,
-            "dias_uteis": 9,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 15,
-            "dias_uteis": 10,
-            "taxa_di": 0.13651
-          },
-          {
-            "dias_corridos": 21,
-            "dias_uteis": 14,
-            "taxa_di": 0.13673
-          },
-          {
-            "dias_corridos": 28,
-            "dias_uteis": 19,
-            "taxa_di": 0.13688
-          },
-          {
-            "dias_corridos": 29,
-            "dias_uteis": 20,
-            "taxa_di": 0.1369
-          },
-          {
-            "dias_corridos": 30,
-            "dias_uteis": 21,
-            "taxa_di": 0.13692
-          },
-          {
-            "dias_corridos": 31,
-            "dias_uteis": 22,
-            "taxa_di": 0.13694
-          },
-          {
-            "dias_corridos": 32,
-            "dias_uteis": 23,
-            "taxa_di": 0.13695
-          },
-          {
-            "dias_corridos": 37,
-            "dias_uteis": 26,
-            "taxa_di": 0.13699
-          },
-          {
-            "dias_corridos": 42,
-            "dias_uteis": 28,
-            "taxa_di": 0.13701
-          },
-          {
-            "dias_corridos": 43,
-            "dias_uteis": 29,
-            "taxa_di": 0.13702
-          },
-          {
-            "dias_corridos": 44,
-            "dias_uteis": 30,
-            "taxa_di": 0.13703
-          },
-          {
-            "dias_corridos": 49,
-            "dias_uteis": 32,
-            "taxa_di": 0.13705
-          },
-          {
-            "dias_corridos": 60,
-            "dias_uteis": 41,
-            "taxa_di": 0.13727
-          },
-          {
-            "dias_corridos": 63,
-            "dias_uteis": 42,
-            "taxa_di": 0.13729
-          },
-          {
-            "dias_corridos": 65,
-            "dias_uteis": 44,
-            "taxa_di": 0.13733
-          },
-          {
-            "dias_corridos": 66,
-            "dias_uteis": 45,
-            "taxa_di": 0.13734
-          },
-          {
-            "dias_corridos": 72,
-            "dias_uteis": 49,
-            "taxa_di": 0.1374
-          },
-          {
-            "dias_corridos": 74,
-            "dias_uteis": 51,
-            "taxa_di": 0.13743
-          },
-          {
-            "dias_corridos": 77,
-            "dias_uteis": 52,
-            "taxa_di": 0.13744
-          },
-          {
-            "dias_corridos": 88,
-            "dias_uteis": 59,
-            "taxa_di": 0.13777
-          },
-          {
-            "dias_corridos": 91,
-            "dias_uteis": 60,
-            "taxa_di": 0.13781
-          },
-          {
-            "dias_corridos": 92,
-            "dias_uteis": 61,
-            "taxa_di": 0.13785
-          },
-          {
-            "dias_corridos": 93,
-            "dias_uteis": 62,
-            "taxa_di": 0.13789
-          },
-          {
-            "dias_corridos": 95,
-            "dias_uteis": 64,
-            "taxa_di": 0.13796
-          },
-          {
-            "dias_corridos": 100,
-            "dias_uteis": 67,
-            "taxa_di": 0.13807
-          },
-          {
-            "dias_corridos": 101,
-            "dias_uteis": 68,
-            "taxa_di": 0.1381
-          },
-          {
-            "dias_corridos": 102,
-            "dias_uteis": 69,
-            "taxa_di": 0.13813
-          },
-          {
-            "dias_corridos": 105,
-            "dias_uteis": 70,
-            "taxa_di": 0.13816
-          },
-          {
-            "dias_corridos": 119,
-            "dias_uteis": 80,
-            "taxa_di": 0.13855
-          },
-          {
-            "dias_corridos": 120,
-            "dias_uteis": 81,
-            "taxa_di": 0.13858
-          },
-          {
-            "dias_corridos": 121,
-            "dias_uteis": 82,
-            "taxa_di": 0.13861
-          },
-          {
-            "dias_corridos": 122,
-            "dias_uteis": 83,
-            "taxa_di": 0.13864
-          },
-          {
-            "dias_corridos": 123,
-            "dias_uteis": 84,
-            "taxa_di": 0.13868
-          },
-          {
-            "dias_corridos": 126,
-            "dias_uteis": 85,
-            "taxa_di": 0.13871
-          },
-          {
-            "dias_corridos": 133,
-            "dias_uteis": 89,
-            "taxa_di": 0.13882
-          },
-          {
-            "dias_corridos": 135,
-            "dias_uteis": 91,
-            "taxa_di": 0.13887
-          },
-          {
-            "dias_corridos": 136,
-            "dias_uteis": 92,
-            "taxa_di": 0.1389
-          },
-          {
-            "dias_corridos": 149,
-            "dias_uteis": 101,
-            "taxa_di": 0.13928
-          },
-          {
-            "dias_corridos": 150,
-            "dias_uteis": 102,
-            "taxa_di": 0.13932
-          },
-          {
-            "dias_corridos": 151,
-            "dias_uteis": 103,
-            "taxa_di": 0.13936
-          },
-          {
-            "dias_corridos": 155,
-            "dias_uteis": 105,
-            "taxa_di": 0.13943
-          },
-          {
-            "dias_corridos": 163,
-            "dias_uteis": 110,
-            "taxa_di": 0.1396
-          },
-          {
-            "dias_corridos": 164,
-            "dias_uteis": 111,
-            "taxa_di": 0.13964
-          },
-          {
-            "dias_corridos": 165,
-            "dias_uteis": 112,
-            "taxa_di": 0.13967
-          },
-          {
-            "dias_corridos": 168,
-            "dias_uteis": 113,
-            "taxa_di": 0.1397
-          },
-          {
-            "dias_corridos": 182,
-            "dias_uteis": 123,
-            "taxa_di": 0.1402
-          },
-          {
-            "dias_corridos": 185,
-            "dias_uteis": 126,
-            "taxa_di": 0.14033
-          },
-          {
-            "dias_corridos": 196,
-            "dias_uteis": 132,
-            "taxa_di": 0.14058
-          },
-          {
-            "dias_corridos": 197,
-            "dias_uteis": 133,
-            "taxa_di": 0.14062
-          },
-          {
-            "dias_corridos": 210,
-            "dias_uteis": 142,
-            "taxa_di": 0.14108
-          },
-          {
-            "dias_corridos": 212,
-            "dias_uteis": 144,
-            "taxa_di": 0.14118
-          },
-          {
-            "dias_corridos": 214,
-            "dias_uteis": 146,
-            "taxa_di": 0.14127
-          },
-          {
-            "dias_corridos": 224,
-            "dias_uteis": 152,
-            "taxa_di": 0.14154
-          },
-          {
-            "dias_corridos": 225,
-            "dias_uteis": 153,
-            "taxa_di": 0.14158
-          },
-          {
-            "dias_corridos": 226,
-            "dias_uteis": 154,
-            "taxa_di": 0.14162
-          },
-          {
-            "dias_corridos": 227,
-            "dias_uteis": 155,
-            "taxa_di": 0.14166
-          },
-          {
-            "dias_corridos": 240,
-            "dias_uteis": 164,
-            "taxa_di": 0.14202
-          },
-          {
-            "dias_corridos": 241,
-            "dias_uteis": 165,
-            "taxa_di": 0.14206
-          },
-          {
-            "dias_corridos": 248,
-            "dias_uteis": 170,
-            "taxa_di": 0.14224
-          },
-          {
-            "dias_corridos": 255,
-            "dias_uteis": 175,
-            "taxa_di": 0.14241
-          },
-          {
-            "dias_corridos": 256,
-            "dias_uteis": 176,
-            "taxa_di": 0.14245
-          },
-          {
-            "dias_corridos": 259,
-            "dias_uteis": 177,
-            "taxa_di": 0.14248
-          },
-          {
-            "dias_corridos": 270,
-            "dias_uteis": 186,
-            "taxa_di": 0.1428
-          },
-          {
-            "dias_corridos": 273,
-            "dias_uteis": 187,
-            "taxa_di": 0.14283
-          },
-          {
-            "dias_corridos": 275,
-            "dias_uteis": 189,
-            "taxa_di": 0.14289
-          },
-          {
-            "dias_corridos": 287,
-            "dias_uteis": 197,
-            "taxa_di": 0.14314
-          },
-          {
-            "dias_corridos": 288,
-            "dias_uteis": 198,
-            "taxa_di": 0.14317
-          },
-          {
-            "dias_corridos": 289,
-            "dias_uteis": 199,
-            "taxa_di": 0.1432
-          },
-          {
-            "dias_corridos": 301,
-            "dias_uteis": 206,
-            "taxa_di": 0.14344
-          },
-          {
-            "dias_corridos": 303,
-            "dias_uteis": 208,
-            "taxa_di": 0.14351
-          },
-          {
-            "dias_corridos": 310,
-            "dias_uteis": 213,
-            "taxa_di": 0.14367
-          },
-          {
-            "dias_corridos": 318,
-            "dias_uteis": 219,
-            "taxa_di": 0.14385
-          },
-          {
-            "dias_corridos": 319,
-            "dias_uteis": 220,
-            "taxa_di": 0.14388
-          },
-          {
-            "dias_corridos": 331,
-            "dias_uteis": 227,
-            "taxa_di": 0.14409
-          },
-          {
-            "dias_corridos": 336,
-            "dias_uteis": 230,
-            "taxa_di": 0.14418
-          },
-          {
-            "dias_corridos": 346,
-            "dias_uteis": 238,
-            "taxa_di": 0.1444
-          },
-          {
-            "dias_corridos": 347,
-            "dias_uteis": 239,
-            "taxa_di": 0.14442
-          },
-          {
-            "dias_corridos": 350,
-            "dias_uteis": 240,
-            "taxa_di": 0.14445
-          },
-          {
-            "dias_corridos": 360,
-            "dias_uteis": 247,
-            "taxa_di": 0.14463
-          },
-          {
-            "dias_corridos": 365,
-            "dias_uteis": 249,
-            "taxa_di": 0.14468
-          },
-          {
-            "dias_corridos": 371,
-            "dias_uteis": 253,
-            "taxa_di": 0.14477
-          },
-          {
-            "dias_corridos": 379,
-            "dias_uteis": 259,
-            "taxa_di": 0.14491
-          },
-          {
-            "dias_corridos": 380,
-            "dias_uteis": 260,
-            "taxa_di": 0.14493
-          },
-          {
-            "dias_corridos": 392,
-            "dias_uteis": 268,
-            "taxa_di": 0.14516
-          },
-          {
-            "dias_corridos": 394,
-            "dias_uteis": 270,
-            "taxa_di": 0.14522
-          },
-          {
-            "dias_corridos": 400,
-            "dias_uteis": 274,
-            "taxa_di": 0.14533
-          },
-          {
-            "dias_corridos": 408,
-            "dias_uteis": 280,
-            "taxa_di": 0.14548
-          },
-          {
-            "dias_corridos": 409,
-            "dias_uteis": 281,
-            "taxa_di": 0.14551
-          },
-          {
-            "dias_corridos": 413,
-            "dias_uteis": 283,
-            "taxa_di": 0.14556
-          },
-          {
-            "dias_corridos": 420,
-            "dias_uteis": 288,
-            "taxa_di": 0.1457
-          },
-          {
-            "dias_corridos": 427,
-            "dias_uteis": 293,
-            "taxa_di": 0.14584
-          },
-          {
-            "dias_corridos": 441,
-            "dias_uteis": 303,
-            "taxa_di": 0.1461
-          },
-          {
-            "dias_corridos": 450,
-            "dias_uteis": 310,
-            "taxa_di": 0.14628
-          },
-          {
-            "dias_corridos": 456,
-            "dias_uteis": 314,
-            "taxa_di": 0.14637
-          },
-          {
-            "dias_corridos": 457,
-            "dias_uteis": 315,
-            "taxa_di": 0.1464
-          },
-          {
-            "dias_corridos": 466,
-            "dias_uteis": 322,
-            "taxa_di": 0.14656
-          },
-          {
-            "dias_corridos": 480,
-            "dias_uteis": 330,
-            "taxa_di": 0.14673
-          },
-          {
-            "dias_corridos": 485,
-            "dias_uteis": 333,
-            "taxa_di": 0.1468
-          },
-          {
-            "dias_corridos": 493,
-            "dias_uteis": 339,
-            "taxa_di": 0.14692
-          },
-          {
-            "dias_corridos": 501,
-            "dias_uteis": 345,
-            "taxa_di": 0.14704
-          },
-          {
-            "dias_corridos": 504,
-            "dias_uteis": 346,
-            "taxa_di": 0.14706
-          },
-          {
-            "dias_corridos": 511,
-            "dias_uteis": 351,
-            "taxa_di": 0.14719
-          },
-          {
-            "dias_corridos": 513,
-            "dias_uteis": 353,
-            "taxa_di": 0.14724
-          },
-          {
-            "dias_corridos": 528,
-            "dias_uteis": 362,
-            "taxa_di": 0.14746
-          },
-          {
-            "dias_corridos": 540,
-            "dias_uteis": 369,
-            "taxa_di": 0.14763
-          },
-          {
-            "dias_corridos": 546,
-            "dias_uteis": 373,
-            "taxa_di": 0.14772
-          },
-          {
-            "dias_corridos": 563,
-            "dias_uteis": 386,
-            "taxa_di": 0.148
-          },
-          {
-            "dias_corridos": 570,
-            "dias_uteis": 391,
-            "taxa_di": 0.1481
-          },
-          {
-            "dias_corridos": 576,
-            "dias_uteis": 395,
-            "taxa_di": 0.14819
-          },
-          {
-            "dias_corridos": 583,
-            "dias_uteis": 399,
-            "taxa_di": 0.14827
-          },
-          {
-            "dias_corridos": 595,
-            "dias_uteis": 407,
-            "taxa_di": 0.14842
-          },
-          {
-            "dias_corridos": 602,
-            "dias_uteis": 412,
-            "taxa_di": 0.1485
-          },
-          {
-            "dias_corridos": 630,
-            "dias_uteis": 432,
-            "taxa_di": 0.14879
-          },
-          {
-            "dias_corridos": 638,
-            "dias_uteis": 438,
-            "taxa_di": 0.14888
-          },
-          {
-            "dias_corridos": 639,
-            "dias_uteis": 439,
-            "taxa_di": 0.14889
-          },
-          {
-            "dias_corridos": 655,
-            "dias_uteis": 451,
-            "taxa_di": 0.14905
-          },
-          {
-            "dias_corridos": 660,
-            "dias_uteis": 454,
-            "taxa_di": 0.14909
-          },
-          {
-            "dias_corridos": 674,
-            "dias_uteis": 463,
-            "taxa_di": 0.1492
-          },
-          {
-            "dias_corridos": 686,
-            "dias_uteis": 471,
-            "taxa_di": 0.1493
-          },
-          {
-            "dias_corridos": 690,
-            "dias_uteis": 475,
-            "taxa_di": 0.14937
-          },
-          {
-            "dias_corridos": 702,
-            "dias_uteis": 482,
-            "taxa_di": 0.14948
-          },
-          {
-            "dias_corridos": 716,
-            "dias_uteis": 492,
-            "taxa_di": 0.14964
-          },
-          {
-            "dias_corridos": 721,
-            "dias_uteis": 494,
-            "taxa_di": 0.14967
-          },
-          {
-            "dias_corridos": 731,
-            "dias_uteis": 501,
-            "taxa_di": 0.14977
-          },
-          {
-            "dias_corridos": 746,
-            "dias_uteis": 511,
-            "taxa_di": 0.1499
-          },
-          {
-            "dias_corridos": 750,
-            "dias_uteis": 513,
-            "taxa_di": 0.14992
-          },
-          {
-            "dias_corridos": 758,
-            "dias_uteis": 519,
-            "taxa_di": 0.14999
-          },
-          {
-            "dias_corridos": 765,
-            "dias_uteis": 524,
-            "taxa_di": 0.15005
-          },
-          {
-            "dias_corridos": 778,
-            "dias_uteis": 531,
-            "taxa_di": 0.15013
-          },
-          {
-            "dias_corridos": 780,
-            "dias_uteis": 533,
-            "taxa_di": 0.15016
-          },
-          {
-            "dias_corridos": 812,
-            "dias_uteis": 555,
-            "taxa_di": 0.15044
-          },
-          {
-            "dias_corridos": 822,
-            "dias_uteis": 561,
-            "taxa_di": 0.15051
-          },
-          {
-            "dias_corridos": 840,
-            "dias_uteis": 573,
-            "taxa_di": 0.15066
-          },
-          {
-            "dias_corridos": 868,
-            "dias_uteis": 592,
-            "taxa_di": 0.15087
-          },
-          {
-            "dias_corridos": 870,
-            "dias_uteis": 594,
-            "taxa_di": 0.15089
-          },
-          {
-            "dias_corridos": 900,
-            "dias_uteis": 615,
-            "taxa_di": 0.15111
-          },
-          {
-            "dias_corridos": 911,
-            "dias_uteis": 622,
-            "taxa_di": 0.15118
-          },
-          {
-            "dias_corridos": 931,
-            "dias_uteis": 635,
-            "taxa_di": 0.15131
-          },
-          {
-            "dias_corridos": 959,
-            "dias_uteis": 655,
-            "taxa_di": 0.15149
-          },
-          {
-            "dias_corridos": 960,
-            "dias_uteis": 656,
-            "taxa_di": 0.15149
-          },
-          {
-            "dias_corridos": 989,
-            "dias_uteis": 677,
-            "taxa_di": 0.15158
-          },
-          {
-            "dias_corridos": 990,
-            "dias_uteis": 678,
-            "taxa_di": 0.15159
-          },
-          {
-            "dias_corridos": 1003,
-            "dias_uteis": 687,
-            "taxa_di": 0.15162
-          },
-          {
-            "dias_corridos": 1022,
-            "dias_uteis": 700,
-            "taxa_di": 0.15167
-          },
-          {
-            "dias_corridos": 1050,
-            "dias_uteis": 719,
-            "taxa_di": 0.15174
-          },
-          {
-            "dias_corridos": 1080,
-            "dias_uteis": 740,
-            "taxa_di": 0.15187
-          },
-          {
-            "dias_corridos": 1081,
-            "dias_uteis": 741,
-            "taxa_di": 0.15188
-          },
-          {
-            "dias_corridos": 1096,
-            "dias_uteis": 750,
-            "taxa_di": 0.1519
-          },
-          {
-            "dias_corridos": 1110,
-            "dias_uteis": 759,
-            "taxa_di": 0.15193
-          },
-          {
-            "dias_corridos": 1113,
-            "dias_uteis": 760,
-            "taxa_di": 0.15193
-          },
-          {
-            "dias_corridos": 1141,
-            "dias_uteis": 779,
-            "taxa_di": 0.15203
-          },
-          {
-            "dias_corridos": 1143,
-            "dias_uteis": 780,
-            "taxa_di": 0.15204
-          },
-          {
-            "dias_corridos": 1170,
-            "dias_uteis": 799,
-            "taxa_di": 0.15207
-          },
-          {
-            "dias_corridos": 1187,
-            "dias_uteis": 812,
-            "taxa_di": 0.15209
-          },
-          {
-            "dias_corridos": 1200,
-            "dias_uteis": 821,
-            "taxa_di": 0.15211
-          },
-          {
-            "dias_corridos": 1232,
-            "dias_uteis": 841,
-            "taxa_di": 0.15214
-          },
-          {
-            "dias_corridos": 1276,
-            "dias_uteis": 871,
-            "taxa_di": 0.15222
-          },
-          {
-            "dias_corridos": 1323,
-            "dias_uteis": 903,
-            "taxa_di": 0.15229
-          },
-          {
-            "dias_corridos": 1368,
-            "dias_uteis": 936,
-            "taxa_di": 0.15233
-          },
-          {
-            "dias_corridos": 1402,
-            "dias_uteis": 960,
-            "taxa_di": 0.15235
-          },
-          {
-            "dias_corridos": 1415,
-            "dias_uteis": 969,
-            "taxa_di": 0.15236
-          },
-          {
-            "dias_corridos": 1442,
-            "dias_uteis": 988,
-            "taxa_di": 0.15241
-          },
-          {
-            "dias_corridos": 1463,
-            "dias_uteis": 1002,
-            "taxa_di": 0.15245
-          },
-          {
-            "dias_corridos": 1493,
-            "dias_uteis": 1023,
-            "taxa_di": 0.15251
-          },
-          {
-            "dias_corridos": 1508,
-            "dias_uteis": 1032,
-            "taxa_di": 0.15253
-          },
-          {
-            "dias_corridos": 1554,
-            "dias_uteis": 1064,
-            "taxa_di": 0.15255
-          },
-          {
-            "dias_corridos": 1584,
-            "dias_uteis": 1084,
-            "taxa_di": 0.15256
-          },
-          {
-            "dias_corridos": 1597,
-            "dias_uteis": 1093,
-            "taxa_di": 0.15256
-          },
-          {
-            "dias_corridos": 1641,
-            "dias_uteis": 1122,
-            "taxa_di": 0.15264
-          },
-          {
-            "dias_corridos": 1659,
-            "dias_uteis": 1134,
-            "taxa_di": 0.15268
-          },
-          {
-            "dias_corridos": 1675,
-            "dias_uteis": 1145,
-            "taxa_di": 0.15271
-          },
-          {
-            "dias_corridos": 1688,
-            "dias_uteis": 1154,
-            "taxa_di": 0.15273
-          },
-          {
-            "dias_corridos": 1733,
-            "dias_uteis": 1187,
-            "taxa_di": 0.1528
-          },
-          {
-            "dias_corridos": 1750,
-            "dias_uteis": 1198,
-            "taxa_di": 0.15283
-          },
-          {
-            "dias_corridos": 1766,
-            "dias_uteis": 1210,
-            "taxa_di": 0.15285
-          },
-          {
-            "dias_corridos": 1780,
-            "dias_uteis": 1220,
-            "taxa_di": 0.15287
-          },
-          {
-            "dias_corridos": 1800,
-            "dias_uteis": 1234,
-            "taxa_di": 0.15294
-          },
-          {
-            "dias_corridos": 1827,
-            "dias_uteis": 1253,
-            "taxa_di": 0.15303
-          },
-          {
-            "dias_corridos": 1841,
-            "dias_uteis": 1262,
-            "taxa_di": 0.15307
-          },
-          {
-            "dias_corridos": 1857,
-            "dias_uteis": 1274,
-            "taxa_di": 0.15313
-          },
-          {
-            "dias_corridos": 1873,
-            "dias_uteis": 1284,
-            "taxa_di": 0.15317
-          },
-          {
-            "dias_corridos": 1918,
-            "dias_uteis": 1313,
-            "taxa_di": 0.15322
-          },
-          {
-            "dias_corridos": 2009,
-            "dias_uteis": 1376,
-            "taxa_di": 0.15331
-          },
-          {
-            "dias_corridos": 2100,
-            "dias_uteis": 1440,
-            "taxa_di": 0.15339
-          },
-          {
-            "dias_corridos": 2160,
-            "dias_uteis": 1482,
-            "taxa_di": 0.15345
-          },
-          {
-            "dias_corridos": 2192,
-            "dias_uteis": 1502,
-            "taxa_di": 0.15347
-          },
-          {
-            "dias_corridos": 2240,
-            "dias_uteis": 1536,
-            "taxa_di": 0.15351
-          },
-          {
-            "dias_corridos": 2283,
-            "dias_uteis": 1567,
-            "taxa_di": 0.15353
-          },
-          {
-            "dias_corridos": 2373,
-            "dias_uteis": 1627,
-            "taxa_di": 0.15356
-          },
-          {
-            "dias_corridos": 2464,
-            "dias_uteis": 1691,
-            "taxa_di": 0.15359
-          },
-          {
-            "dias_corridos": 2520,
-            "dias_uteis": 1730,
-            "taxa_di": 0.15361
-          },
-          {
-            "dias_corridos": 2557,
-            "dias_uteis": 1754,
-            "taxa_di": 0.15362
-          },
-          {
-            "dias_corridos": 2604,
-            "dias_uteis": 1787,
-            "taxa_di": 0.15363
-          },
-          {
-            "dias_corridos": 2648,
-            "dias_uteis": 1819,
-            "taxa_di": 0.15361
-          },
-          {
-            "dias_corridos": 2737,
-            "dias_uteis": 1877,
-            "taxa_di": 0.15357
-          },
-          {
-            "dias_corridos": 2829,
-            "dias_uteis": 1942,
-            "taxa_di": 0.15353
-          },
-          {
-            "dias_corridos": 2880,
-            "dias_uteis": 1978,
-            "taxa_di": 0.15351
-          },
-          {
-            "dias_corridos": 2922,
-            "dias_uteis": 2005,
-            "taxa_di": 0.1535
-          },
-          {
-            "dias_corridos": 2969,
-            "dias_uteis": 2035,
-            "taxa_di": 0.15348
-          },
-          {
-            "dias_corridos": 3013,
-            "dias_uteis": 2065,
-            "taxa_di": 0.15343
-          },
-          {
-            "dias_corridos": 3102,
-            "dias_uteis": 2126,
-            "taxa_di": 0.15333
-          },
-          {
-            "dias_corridos": 3194,
-            "dias_uteis": 2191,
-            "taxa_di": 0.15324
-          },
-          {
-            "dias_corridos": 3241,
-            "dias_uteis": 2223,
-            "taxa_di": 0.15319
-          },
-          {
-            "dias_corridos": 3287,
-            "dias_uteis": 2254,
-            "taxa_di": 0.15315
-          },
-          {
-            "dias_corridos": 3334,
-            "dias_uteis": 2284,
-            "taxa_di": 0.15311
-          },
-          {
-            "dias_corridos": 3378,
-            "dias_uteis": 2316,
-            "taxa_di": 0.15309
-          },
-          {
-            "dias_corridos": 3468,
-            "dias_uteis": 2375,
-            "taxa_di": 0.15306
-          },
-          {
-            "dias_corridos": 3560,
-            "dias_uteis": 2440,
-            "taxa_di": 0.15303
-          },
-          {
-            "dias_corridos": 3600,
-            "dias_uteis": 2468,
-            "taxa_di": 0.15302
-          },
-          {
-            "dias_corridos": 3654,
-            "dias_uteis": 2506,
-            "taxa_di": 0.153
-          },
-          {
-            "dias_corridos": 3700,
-            "dias_uteis": 2537,
-            "taxa_di": 0.15299
-          },
-          {
-            "dias_corridos": 3747,
-            "dias_uteis": 2568,
-            "taxa_di": 0.15297
-          },
-          {
-            "dias_corridos": 3833,
-            "dias_uteis": 2627,
-            "taxa_di": 0.15293
-          },
-          {
-            "dias_corridos": 3927,
-            "dias_uteis": 2692,
-            "taxa_di": 0.15289
-          },
-          {
-            "dias_corridos": 3962,
-            "dias_uteis": 2716,
-            "taxa_di": 0.15287
-          },
-          {
-            "dias_corridos": 4018,
-            "dias_uteis": 2754,
-            "taxa_di": 0.15285
-          },
-          {
-            "dias_corridos": 4067,
-            "dias_uteis": 2786,
-            "taxa_di": 0.15283
-          },
-          {
-            "dias_corridos": 4109,
-            "dias_uteis": 2816,
-            "taxa_di": 0.15279
-          },
-          {
-            "dias_corridos": 4200,
-            "dias_uteis": 2877,
-            "taxa_di": 0.15272
-          },
-          {
-            "dias_corridos": 4291,
-            "dias_uteis": 2941,
-            "taxa_di": 0.15264
-          },
-          {
-            "dias_corridos": 4320,
-            "dias_uteis": 2961,
-            "taxa_di": 0.15262
-          },
-          {
-            "dias_corridos": 4383,
-            "dias_uteis": 3003,
-            "taxa_di": 0.15257
-          },
-          {
-            "dias_corridos": 4431,
-            "dias_uteis": 3037,
-            "taxa_di": 0.15253
-          },
-          {
-            "dias_corridos": 4474,
-            "dias_uteis": 3068,
-            "taxa_di": 0.15251
-          },
-          {
-            "dias_corridos": 4564,
-            "dias_uteis": 3128,
-            "taxa_di": 0.15246
-          },
-          {
-            "dias_corridos": 4655,
-            "dias_uteis": 3192,
-            "taxa_di": 0.15242
-          },
-          {
-            "dias_corridos": 4680,
-            "dias_uteis": 3210,
-            "taxa_di": 0.1524
-          },
-          {
-            "dias_corridos": 4748,
-            "dias_uteis": 3255,
-            "taxa_di": 0.15237
-          },
-          {
-            "dias_corridos": 4795,
-            "dias_uteis": 3288,
-            "taxa_di": 0.15235
-          },
-          {
-            "dias_corridos": 4839,
-            "dias_uteis": 3318,
-            "taxa_di": 0.15234
-          },
-          {
-            "dias_corridos": 4929,
-            "dias_uteis": 3380,
-            "taxa_di": 0.15232
-          },
-          {
-            "dias_corridos": 5021,
-            "dias_uteis": 3445,
-            "taxa_di": 0.15229
-          },
-          {
-            "dias_corridos": 5040,
-            "dias_uteis": 3458,
-            "taxa_di": 0.15229
-          },
-          {
-            "dias_corridos": 5114,
-            "dias_uteis": 3508,
-            "taxa_di": 0.15227
-          },
-          {
-            "dias_corridos": 5161,
-            "dias_uteis": 3538,
-            "taxa_di": 0.15226
-          },
-          {
-            "dias_corridos": 5205,
-            "dias_uteis": 3570,
-            "taxa_di": 0.15225
-          },
-          {
-            "dias_corridos": 5294,
-            "dias_uteis": 3629,
-            "taxa_di": 0.15223
-          },
-          {
-            "dias_corridos": 5386,
-            "dias_uteis": 3694,
-            "taxa_di": 0.15221
-          },
-          {
-            "dias_corridos": 5400,
-            "dias_uteis": 3704,
-            "taxa_di": 0.15221
-          },
-          {
-            "dias_corridos": 5481,
-            "dias_uteis": 3760,
-            "taxa_di": 0.15219
-          },
-          {
-            "dias_corridos": 5574,
-            "dias_uteis": 3822,
-            "taxa_di": 0.15217
-          },
-          {
-            "dias_corridos": 5580,
-            "dias_uteis": 3826,
-            "taxa_di": 0.15217
-          },
-          {
-            "dias_corridos": 5659,
-            "dias_uteis": 3880,
-            "taxa_di": 0.15216
-          },
-          {
-            "dias_corridos": 5751,
-            "dias_uteis": 3945,
-            "taxa_di": 0.15214
-          },
-          {
-            "dias_corridos": 5845,
-            "dias_uteis": 4011,
-            "taxa_di": 0.15212
-          },
-          {
-            "dias_corridos": 5936,
-            "dias_uteis": 4071,
-            "taxa_di": 0.15211
-          },
-          {
-            "dias_corridos": 6024,
-            "dias_uteis": 4132,
-            "taxa_di": 0.15209
-          },
-          {
-            "dias_corridos": 6118,
-            "dias_uteis": 4197,
-            "taxa_di": 0.15207
-          },
-          {
-            "dias_corridos": 6209,
-            "dias_uteis": 4259,
-            "taxa_di": 0.15206
-          },
-          {
-            "dias_corridos": 6300,
-            "dias_uteis": 4321,
-            "taxa_di": 0.15205
-          },
-          {
-            "dias_corridos": 6391,
-            "dias_uteis": 4382,
-            "taxa_di": 0.15203
-          },
-          {
-            "dias_corridos": 6482,
-            "dias_uteis": 4446,
-            "taxa_di": 0.15202
-          },
-          {
-            "dias_corridos": 6575,
-            "dias_uteis": 4509,
-            "taxa_di": 0.15201
-          },
-          {
-            "dias_corridos": 6666,
-            "dias_uteis": 4574,
-            "taxa_di": 0.15199
-          },
-          {
-            "dias_corridos": 6755,
-            "dias_uteis": 4632,
-            "taxa_di": 0.15198
-          },
-          {
-            "dias_corridos": 6847,
-            "dias_uteis": 4697,
-            "taxa_di": 0.15197
-          },
-          {
-            "dias_corridos": 7031,
-            "dias_uteis": 4820,
-            "taxa_di": 0.15195
-          },
-          {
-            "dias_corridos": 7200,
-            "dias_uteis": 4938,
-            "taxa_di": 0.15192
-          },
-          {
-            "dias_corridos": 7212,
-            "dias_uteis": 4946,
-            "taxa_di": 0.15192
-          },
-          {
-            "dias_corridos": 7396,
-            "dias_uteis": 5071,
-            "taxa_di": 0.1519
-          },
-          {
-            "dias_corridos": 7577,
-            "dias_uteis": 5195,
-            "taxa_di": 0.15188
-          },
-          {
-            "dias_corridos": 7765,
-            "dias_uteis": 5323,
-            "taxa_di": 0.15186
-          },
-          {
-            "dias_corridos": 7945,
-            "dias_uteis": 5447,
-            "taxa_di": 0.15185
-          },
-          {
-            "dias_corridos": 8127,
-            "dias_uteis": 5571,
-            "taxa_di": 0.15183
-          },
-          {
-            "dias_corridos": 8309,
-            "dias_uteis": 5696,
-            "taxa_di": 0.15181
-          },
-          {
-            "dias_corridos": 8492,
-            "dias_uteis": 5823,
-            "taxa_di": 0.1518
-          },
-          {
-            "dias_corridos": 8673,
-            "dias_uteis": 5947,
-            "taxa_di": 0.15178
-          },
-          {
-            "dias_corridos": 9002,
-            "dias_uteis": 6172,
-            "taxa_di": 0.15175
-          },
-          {
-            "dias_corridos": 10409,
-            "dias_uteis": 7136,
-            "taxa_di": 0.15166
-          },
-          {
-            "dias_corridos": 10801,
-            "dias_uteis": 7405,
-            "taxa_di": 0.15164
-          },
-          {
-            "dias_corridos": 12327,
-            "dias_uteis": 8453,
-            "taxa_di": 0.15157
-          }
-        ]
-      },
-      "1 ano": {
-        "data": "2025-11-21",
-        "pontos": [
-          {
-            "dias_corridos": 3,
-            "dias_uteis": 1,
-            "taxa_di": 0.149
-          },
-          {
-            "dias_corridos": 5,
-            "dias_uteis": 3,
-            "taxa_di": 0.14896
+            "taxa_di": 0.1365
           },
           {
             "dias_corridos": 6,
             "dias_uteis": 4,
-            "taxa_di": 0.14895
+            "taxa_di": 0.1365
           },
           {
             "dias_corridos": 7,
             "dias_uteis": 5,
-            "taxa_di": 0.14895
-          },
-          {
-            "dias_corridos": 10,
-            "dias_uteis": 6,
-            "taxa_di": 0.14895
+            "taxa_di": 0.1365
           },
           {
             "dias_corridos": 14,
             "dias_uteis": 10,
-            "taxa_di": 0.14896
+            "taxa_di": 0.13671
+          },
+          {
+            "dias_corridos": 20,
+            "dias_uteis": 14,
+            "taxa_di": 0.13677
           },
           {
             "dias_corridos": 21,
             "dias_uteis": 15,
-            "taxa_di": 0.14897
+            "taxa_di": 0.13678
+          },
+          {
+            "dias_corridos": 22,
+            "dias_uteis": 16,
+            "taxa_di": 0.13679
+          },
+          {
+            "dias_corridos": 23,
+            "dias_uteis": 17,
+            "taxa_di": 0.13679
           },
           {
             "dias_corridos": 24,
-            "dias_uteis": 16,
-            "taxa_di": 0.14897
-          },
-          {
-            "dias_corridos": 25,
-            "dias_uteis": 17,
-            "taxa_di": 0.14897
-          },
-          {
-            "dias_corridos": 26,
             "dias_uteis": 18,
-            "taxa_di": 0.14897
+            "taxa_di": 0.1368
           },
           {
-            "dias_corridos": 27,
-            "dias_uteis": 19,
-            "taxa_di": 0.14897
-          },
-          {
-            "dias_corridos": 28,
-            "dias_uteis": 20,
-            "taxa_di": 0.14897
-          },
-          {
-            "dias_corridos": 31,
+            "dias_corridos": 29,
             "dias_uteis": 21,
-            "taxa_di": 0.14897
+            "taxa_di": 0.13682
           },
           {
-            "dias_corridos": 32,
+            "dias_corridos": 30,
             "dias_uteis": 22,
-            "taxa_di": 0.14897
+            "taxa_di": 0.13682
+          },
+          {
+            "dias_corridos": 34,
+            "dias_uteis": 23,
+            "taxa_di": 0.13683
           },
           {
             "dias_corridos": 35,
             "dias_uteis": 24,
-            "taxa_di": 0.14897
+            "taxa_di": 0.13683
           },
           {
-            "dias_corridos": 38,
+            "dias_corridos": 36,
             "dias_uteis": 25,
-            "taxa_di": 0.14897
+            "taxa_di": 0.13683
           },
           {
-            "dias_corridos": 39,
-            "dias_uteis": 26,
-            "taxa_di": 0.14897
+            "dias_corridos": 41,
+            "dias_uteis": 27,
+            "taxa_di": 0.13684
           },
           {
-            "dias_corridos": 42,
-            "dias_uteis": 28,
-            "taxa_di": 0.14897
-          },
-          {
-            "dias_corridos": 54,
+            "dias_corridos": 52,
             "dias_uteis": 36,
-            "taxa_di": 0.14894
+            "taxa_di": 0.13698
           },
           {
             "dias_corridos": 55,
             "dias_uteis": 37,
-            "taxa_di": 0.14894
+            "taxa_di": 0.13699
           },
           {
-            "dias_corridos": 56,
-            "dias_uteis": 38,
-            "taxa_di": 0.14893
-          },
-          {
-            "dias_corridos": 59,
+            "dias_corridos": 57,
             "dias_uteis": 39,
-            "taxa_di": 0.14893
+            "taxa_di": 0.13701
           },
           {
-            "dias_corridos": 60,
+            "dias_corridos": 58,
             "dias_uteis": 40,
-            "taxa_di": 0.14893
-          },
-          {
-            "dias_corridos": 61,
-            "dias_uteis": 41,
-            "taxa_di": 0.14893
+            "taxa_di": 0.13702
           },
           {
             "dias_corridos": 62,
             "dias_uteis": 42,
-            "taxa_di": 0.14892
+            "taxa_di": 0.13703
           },
           {
-            "dias_corridos": 68,
+            "dias_corridos": 64,
+            "dias_uteis": 44,
+            "taxa_di": 0.13705
+          },
+          {
+            "dias_corridos": 66,
             "dias_uteis": 46,
-            "taxa_di": 0.14892
+            "taxa_di": 0.13706
           },
           {
-            "dias_corridos": 70,
-            "dias_uteis": 48,
-            "taxa_di": 0.14891
+            "dias_corridos": 69,
+            "dias_uteis": 47,
+            "taxa_di": 0.13707
           },
           {
-            "dias_corridos": 73,
-            "dias_uteis": 49,
-            "taxa_di": 0.14891
+            "dias_corridos": 80,
+            "dias_uteis": 54,
+            "taxa_di": 0.13739
           },
           {
-            "dias_corridos": 89,
+            "dias_corridos": 83,
+            "dias_uteis": 55,
+            "taxa_di": 0.13743
+          },
+          {
+            "dias_corridos": 84,
+            "dias_uteis": 56,
+            "taxa_di": 0.13747
+          },
+          {
+            "dias_corridos": 85,
+            "dias_uteis": 57,
+            "taxa_di": 0.13751
+          },
+          {
+            "dias_corridos": 87,
             "dias_uteis": 59,
-            "taxa_di": 0.14864
+            "taxa_di": 0.13758
           },
           {
             "dias_corridos": 90,
             "dias_uteis": 60,
-            "taxa_di": 0.14862
+            "taxa_di": 0.13761
           },
           {
-            "dias_corridos": 91,
-            "dias_uteis": 61,
-            "taxa_di": 0.1486
+            "dias_corridos": 92,
+            "dias_uteis": 62,
+            "taxa_di": 0.13767
           },
           {
-            "dias_corridos": 96,
+            "dias_corridos": 93,
+            "dias_uteis": 63,
+            "taxa_di": 0.1377
+          },
+          {
+            "dias_corridos": 94,
             "dias_uteis": 64,
-            "taxa_di": 0.14853
+            "taxa_di": 0.13773
           },
           {
             "dias_corridos": 97,
             "dias_uteis": 65,
-            "taxa_di": 0.14852
+            "taxa_di": 0.13776
           },
           {
-            "dias_corridos": 98,
-            "dias_uteis": 66,
-            "taxa_di": 0.1485
+            "dias_corridos": 111,
+            "dias_uteis": 75,
+            "taxa_di": 0.13809
           },
           {
-            "dias_corridos": 101,
-            "dias_uteis": 67,
-            "taxa_di": 0.14848
+            "dias_corridos": 112,
+            "dias_uteis": 76,
+            "taxa_di": 0.13811
+          },
+          {
+            "dias_corridos": 113,
+            "dias_uteis": 77,
+            "taxa_di": 0.13814
+          },
+          {
+            "dias_corridos": 114,
+            "dias_uteis": 78,
+            "taxa_di": 0.13817
           },
           {
             "dias_corridos": 115,
-            "dias_uteis": 77,
-            "taxa_di": 0.14812
-          },
-          {
-            "dias_corridos": 116,
-            "dias_uteis": 78,
-            "taxa_di": 0.14809
-          },
-          {
-            "dias_corridos": 117,
             "dias_uteis": 79,
-            "taxa_di": 0.14806
+            "taxa_di": 0.13819
           },
           {
             "dias_corridos": 118,
             "dias_uteis": 80,
-            "taxa_di": 0.14803
+            "taxa_di": 0.13822
           },
           {
-            "dias_corridos": 119,
-            "dias_uteis": 81,
-            "taxa_di": 0.148
-          },
-          {
-            "dias_corridos": 122,
+            "dias_corridos": 120,
             "dias_uteis": 82,
-            "taxa_di": 0.14798
+            "taxa_di": 0.13827
           },
           {
-            "dias_corridos": 130,
-            "dias_uteis": 88,
-            "taxa_di": 0.14782
+            "dias_corridos": 125,
+            "dias_uteis": 84,
+            "taxa_di": 0.13831
           },
           {
-            "dias_corridos": 131,
-            "dias_uteis": 89,
-            "taxa_di": 0.1478
+            "dias_corridos": 127,
+            "dias_uteis": 86,
+            "taxa_di": 0.13836
           },
           {
-            "dias_corridos": 144,
+            "dias_corridos": 128,
+            "dias_uteis": 87,
+            "taxa_di": 0.13838
+          },
+          {
+            "dias_corridos": 141,
+            "dias_uteis": 96,
+            "taxa_di": 0.13873
+          },
+          {
+            "dias_corridos": 142,
             "dias_uteis": 97,
-            "taxa_di": 0.14739
+            "taxa_di": 0.13877
           },
           {
-            "dias_corridos": 145,
+            "dias_corridos": 143,
             "dias_uteis": 98,
-            "taxa_di": 0.14734
+            "taxa_di": 0.1388
           },
           {
-            "dias_corridos": 146,
-            "dias_uteis": 99,
-            "taxa_di": 0.1473
+            "dias_corridos": 147,
+            "dias_uteis": 100,
+            "taxa_di": 0.13887
+          },
+          {
+            "dias_corridos": 149,
+            "dias_uteis": 101,
+            "taxa_di": 0.1389
           },
           {
             "dias_corridos": 150,
-            "dias_uteis": 101,
-            "taxa_di": 0.14721
+            "dias_uteis": 102,
+            "taxa_di": 0.13893
           },
           {
-            "dias_corridos": 154,
-            "dias_uteis": 104,
-            "taxa_di": 0.14708
+            "dias_corridos": 155,
+            "dias_uteis": 105,
+            "taxa_di": 0.13902
           },
           {
-            "dias_corridos": 158,
+            "dias_corridos": 156,
             "dias_uteis": 106,
-            "taxa_di": 0.147
+            "taxa_di": 0.13905
+          },
+          {
+            "dias_corridos": 157,
+            "dias_uteis": 107,
+            "taxa_di": 0.13908
           },
           {
             "dias_corridos": 160,
             "dias_uteis": 108,
-            "taxa_di": 0.14693
+            "taxa_di": 0.13911
           },
           {
-            "dias_corridos": 164,
-            "dias_uteis": 109,
-            "taxa_di": 0.14689
-          },
-          {
-            "dias_corridos": 173,
-            "dias_uteis": 116,
-            "taxa_di": 0.14636
-          },
-          {
-            "dias_corridos": 175,
+            "dias_corridos": 174,
             "dias_uteis": 118,
-            "taxa_di": 0.14622
+            "taxa_di": 0.13959
           },
           {
-            "dias_corridos": 180,
+            "dias_corridos": 177,
             "dias_uteis": 121,
-            "taxa_di": 0.14601
+            "taxa_di": 0.13972
           },
           {
             "dias_corridos": 181,
-            "dias_uteis": 122,
-            "taxa_di": 0.14595
+            "dias_uteis": 123,
+            "taxa_di": 0.1398
+          },
+          {
+            "dias_corridos": 188,
+            "dias_uteis": 127,
+            "taxa_di": 0.13996
           },
           {
             "dias_corridos": 189,
             "dias_uteis": 128,
-            "taxa_di": 0.14558
+            "taxa_di": 0.14
           },
           {
-            "dias_corridos": 192,
-            "dias_uteis": 129,
-            "taxa_di": 0.14552
+            "dias_corridos": 204,
+            "dias_uteis": 139,
+            "taxa_di": 0.1405
           },
           {
-            "dias_corridos": 208,
-            "dias_uteis": 140,
-            "taxa_di": 0.14479
-          },
-          {
-            "dias_corridos": 209,
+            "dias_corridos": 206,
             "dias_uteis": 141,
-            "taxa_di": 0.14473
+            "taxa_di": 0.14058
           },
           {
             "dias_corridos": 210,
-            "dias_uteis": 142,
-            "taxa_di": 0.14467
+            "dias_uteis": 143,
+            "taxa_di": 0.14066
+          },
+          {
+            "dias_corridos": 216,
+            "dias_uteis": 147,
+            "taxa_di": 0.14081
           },
           {
             "dias_corridos": 217,
-            "dias_uteis": 147,
-            "taxa_di": 0.14438
-          },
-          {
-            "dias_corridos": 220,
             "dias_uteis": 148,
-            "taxa_di": 0.14433
+            "taxa_di": 0.14085
           },
           {
-            "dias_corridos": 221,
+            "dias_corridos": 218,
             "dias_uteis": 149,
-            "taxa_di": 0.14427
+            "taxa_di": 0.14088
           },
           {
-            "dias_corridos": 222,
+            "dias_corridos": 219,
             "dias_uteis": 150,
-            "taxa_di": 0.14422
+            "taxa_di": 0.14092
           },
           {
-            "dias_corridos": 236,
+            "dias_corridos": 233,
             "dias_uteis": 160,
-            "taxa_di": 0.14358
+            "taxa_di": 0.14126
           },
           {
-            "dias_corridos": 241,
-            "dias_uteis": 163,
-            "taxa_di": 0.1434
+            "dias_corridos": 240,
+            "dias_uteis": 165,
+            "taxa_di": 0.14142
           },
           {
-            "dias_corridos": 244,
-            "dias_uteis": 166,
-            "taxa_di": 0.14323
+            "dias_corridos": 247,
+            "dias_uteis": 170,
+            "taxa_di": 0.14156
           },
           {
-            "dias_corridos": 251,
+            "dias_corridos": 248,
             "dias_uteis": 171,
-            "taxa_di": 0.14295
-          },
-          {
-            "dias_corridos": 252,
-            "dias_uteis": 172,
-            "taxa_di": 0.1429
-          },
-          {
-            "dias_corridos": 255,
-            "dias_uteis": 173,
-            "taxa_di": 0.14285
-          },
-          {
-            "dias_corridos": 264,
-            "dias_uteis": 180,
-            "taxa_di": 0.14233
-          },
-          {
-            "dias_corridos": 269,
-            "dias_uteis": 183,
-            "taxa_di": 0.14212
-          },
-          {
-            "dias_corridos": 270,
-            "dias_uteis": 184,
-            "taxa_di": 0.14205
-          },
-          {
-            "dias_corridos": 279,
-            "dias_uteis": 191,
             "taxa_di": 0.14159
           },
           {
-            "dias_corridos": 280,
+            "dias_corridos": 251,
+            "dias_uteis": 172,
+            "taxa_di": 0.14162
+          },
+          {
+            "dias_corridos": 262,
+            "dias_uteis": 181,
+            "taxa_di": 0.14191
+          },
+          {
+            "dias_corridos": 265,
+            "dias_uteis": 182,
+            "taxa_di": 0.14194
+          },
+          {
+            "dias_corridos": 267,
+            "dias_uteis": 184,
+            "taxa_di": 0.14201
+          },
+          {
+            "dias_corridos": 272,
+            "dias_uteis": 187,
+            "taxa_di": 0.14209
+          },
+          {
+            "dias_corridos": 279,
             "dias_uteis": 192,
-            "taxa_di": 0.14152
+            "taxa_di": 0.14224
           },
           {
-            "dias_corridos": 283,
+            "dias_corridos": 280,
             "dias_uteis": 193,
-            "taxa_di": 0.14146
+            "taxa_di": 0.14226
           },
           {
-            "dias_corridos": 284,
+            "dias_corridos": 281,
             "dias_uteis": 194,
-            "taxa_di": 0.1414
+            "taxa_di": 0.14229
           },
           {
-            "dias_corridos": 298,
+            "dias_corridos": 295,
             "dias_uteis": 203,
-            "taxa_di": 0.1408
-          },
-          {
-            "dias_corridos": 299,
-            "dias_uteis": 204,
-            "taxa_di": 0.14073
+            "taxa_di": 0.14259
           },
           {
             "dias_corridos": 300,
-            "dias_uteis": 205,
-            "taxa_di": 0.14067
+            "dias_uteis": 206,
+            "taxa_di": 0.14268
           },
           {
-            "dias_corridos": 305,
+            "dias_corridos": 302,
             "dias_uteis": 208,
-            "taxa_di": 0.14048
+            "taxa_di": 0.14274
           },
           {
-            "dias_corridos": 313,
+            "dias_corridos": 310,
             "dias_uteis": 214,
-            "taxa_di": 0.14013
+            "taxa_di": 0.14292
           },
           {
-            "dias_corridos": 314,
+            "dias_corridos": 311,
             "dias_uteis": 215,
-            "taxa_di": 0.14007
+            "taxa_di": 0.14295
           },
           {
-            "dias_corridos": 327,
-            "dias_uteis": 223,
-            "taxa_di": 0.13953
+            "dias_corridos": 323,
+            "dias_uteis": 222,
+            "taxa_di": 0.14311
           },
           {
-            "dias_corridos": 329,
+            "dias_corridos": 328,
             "dias_uteis": 225,
-            "taxa_di": 0.13941
+            "taxa_di": 0.14317
           },
           {
-            "dias_corridos": 332,
-            "dias_uteis": 226,
-            "taxa_di": 0.13934
+            "dias_corridos": 330,
+            "dias_uteis": 227,
+            "taxa_di": 0.14321
           },
           {
-            "dias_corridos": 341,
+            "dias_corridos": 338,
             "dias_uteis": 233,
-            "taxa_di": 0.13892
+            "taxa_di": 0.14333
           },
           {
-            "dias_corridos": 343,
+            "dias_corridos": 339,
+            "dias_uteis": 234,
+            "taxa_di": 0.14335
+          },
+          {
+            "dias_corridos": 342,
             "dias_uteis": 235,
-            "taxa_di": 0.1388
+            "taxa_di": 0.14337
           },
           {
-            "dias_corridos": 347,
-            "dias_uteis": 236,
-            "taxa_di": 0.13874
+            "dias_corridos": 357,
+            "dias_uteis": 244,
+            "taxa_di": 0.14359
           },
           {
             "dias_corridos": 360,
-            "dias_uteis": 245,
-            "taxa_di": 0.13815
-          },
-          {
-            "dias_corridos": 362,
             "dias_uteis": 247,
-            "taxa_di": 0.13803
+            "taxa_di": 0.14366
           },
           {
             "dias_corridos": 363,
             "dias_uteis": 248,
-            "taxa_di": 0.13797
+            "taxa_di": 0.14368
           },
           {
-            "dias_corridos": 374,
+            "dias_corridos": 371,
             "dias_uteis": 254,
-            "taxa_di": 0.13761
+            "taxa_di": 0.14382
           },
           {
-            "dias_corridos": 375,
+            "dias_corridos": 372,
             "dias_uteis": 255,
-            "taxa_di": 0.13755
+            "taxa_di": 0.14384
           },
           {
-            "dias_corridos": 390,
-            "dias_uteis": 266,
-            "taxa_di": 0.13692
+            "dias_corridos": 386,
+            "dias_uteis": 265,
+            "taxa_di": 0.14409
+          },
+          {
+            "dias_corridos": 391,
+            "dias_uteis": 268,
+            "taxa_di": 0.14416
           },
           {
             "dias_corridos": 392,
-            "dias_uteis": 268,
-            "taxa_di": 0.13681
+            "dias_uteis": 269,
+            "taxa_di": 0.14418
           },
           {
-            "dias_corridos": 402,
-            "dias_uteis": 273,
-            "taxa_di": 0.13655
-          },
-          {
-            "dias_corridos": 404,
+            "dias_corridos": 400,
             "dias_uteis": 275,
-            "taxa_di": 0.13644
+            "taxa_di": 0.14431
           },
           {
-            "dias_corridos": 409,
-            "dias_uteis": 277,
-            "taxa_di": 0.13634
+            "dias_corridos": 401,
+            "dias_uteis": 276,
+            "taxa_di": 0.14434
+          },
+          {
+            "dias_corridos": 405,
+            "dias_uteis": 278,
+            "taxa_di": 0.14438
+          },
+          {
+            "dias_corridos": 419,
+            "dias_uteis": 288,
+            "taxa_di": 0.14464
           },
           {
             "dias_corridos": 420,
-            "dias_uteis": 286,
-            "taxa_di": 0.13591
+            "dias_uteis": 289,
+            "taxa_di": 0.14467
           },
           {
-            "dias_corridos": 434,
-            "dias_uteis": 296,
-            "taxa_di": 0.13546
+            "dias_corridos": 433,
+            "dias_uteis": 298,
+            "taxa_di": 0.14489
           },
           {
-            "dias_corridos": 451,
-            "dias_uteis": 305,
-            "taxa_di": 0.13508
+            "dias_corridos": 448,
+            "dias_uteis": 309,
+            "taxa_di": 0.14515
           },
           {
-            "dias_corridos": 452,
-            "dias_uteis": 306,
-            "taxa_di": 0.13504
+            "dias_corridos": 449,
+            "dias_uteis": 310,
+            "taxa_di": 0.14517
           },
           {
-            "dias_corridos": 453,
-            "dias_uteis": 307,
-            "taxa_di": 0.13499
+            "dias_corridos": 450,
+            "dias_uteis": 311,
+            "taxa_di": 0.14519
           },
           {
-            "dias_corridos": 460,
-            "dias_uteis": 312,
-            "taxa_di": 0.1348
+            "dias_corridos": 458,
+            "dias_uteis": 317,
+            "taxa_di": 0.14532
           },
           {
-            "dias_corridos": 462,
-            "dias_uteis": 314,
-            "taxa_di": 0.13472
+            "dias_corridos": 477,
+            "dias_uteis": 328,
+            "taxa_di": 0.14554
           },
           {
-            "dias_corridos": 479,
-            "dias_uteis": 325,
-            "taxa_di": 0.13431
+            "dias_corridos": 482,
+            "dias_uteis": 331,
+            "taxa_di": 0.1456
           },
           {
-            "dias_corridos": 480,
-            "dias_uteis": 326,
-            "taxa_di": 0.13427
+            "dias_corridos": 485,
+            "dias_uteis": 334,
+            "taxa_di": 0.14566
           },
           {
-            "dias_corridos": 495,
-            "dias_uteis": 336,
-            "taxa_di": 0.13392
+            "dias_corridos": 493,
+            "dias_uteis": 340,
+            "taxa_di": 0.14577
           },
           {
             "dias_corridos": 496,
-            "dias_uteis": 337,
-            "taxa_di": 0.13389
+            "dias_uteis": 341,
+            "taxa_di": 0.14579
           },
           {
-            "dias_corridos": 509,
-            "dias_uteis": 346,
-            "taxa_di": 0.13353
+            "dias_corridos": 505,
+            "dias_uteis": 348,
+            "taxa_di": 0.14594
           },
           {
             "dias_corridos": 510,
-            "dias_uteis": 347,
-            "taxa_di": 0.1335
+            "dias_uteis": 350,
+            "taxa_di": 0.14598
           },
           {
-            "dias_corridos": 542,
+            "dias_corridos": 520,
+            "dias_uteis": 357,
+            "taxa_di": 0.14613
+          },
+          {
+            "dias_corridos": 538,
             "dias_uteis": 368,
-            "taxa_di": 0.13274
+            "taxa_di": 0.14635
+          },
+          {
+            "dias_corridos": 540,
+            "dias_uteis": 370,
+            "taxa_di": 0.14638
+          },
+          {
+            "dias_corridos": 555,
+            "dias_uteis": 381,
+            "taxa_di": 0.14659
+          },
+          {
+            "dias_corridos": 568,
+            "dias_uteis": 390,
+            "taxa_di": 0.14674
           },
           {
             "dias_corridos": 570,
-            "dias_uteis": 387,
-            "taxa_di": 0.13213
+            "dias_uteis": 391,
+            "taxa_di": 0.14676
           },
           {
-            "dias_corridos": 572,
-            "dias_uteis": 389,
-            "taxa_di": 0.13206
+            "dias_corridos": 575,
+            "dias_uteis": 394,
+            "taxa_di": 0.14681
           },
           {
             "dias_corridos": 587,
-            "dias_uteis": 400,
-            "taxa_di": 0.13174
+            "dias_uteis": 402,
+            "taxa_di": 0.14694
           },
           {
-            "dias_corridos": 600,
-            "dias_uteis": 409,
-            "taxa_di": 0.1315
-          },
-          {
-            "dias_corridos": 619,
-            "dias_uteis": 422,
-            "taxa_di": 0.13116
+            "dias_corridos": 601,
+            "dias_uteis": 412,
+            "taxa_di": 0.14709
           },
           {
             "dias_corridos": 630,
-            "dias_uteis": 431,
-            "taxa_di": 0.13096
+            "dias_uteis": 433,
+            "taxa_di": 0.14738
           },
           {
-            "dias_corridos": 633,
-            "dias_uteis": 432,
-            "taxa_di": 0.13094
-          },
-          {
-            "dias_corridos": 635,
+            "dias_corridos": 631,
             "dias_uteis": 434,
-            "taxa_di": 0.1309
+            "taxa_di": 0.14739
           },
           {
-            "dias_corridos": 661,
-            "dias_uteis": 451,
-            "taxa_di": 0.13055
+            "dias_corridos": 647,
+            "dias_uteis": 446,
+            "taxa_di": 0.14754
           },
           {
-            "dias_corridos": 663,
-            "dias_uteis": 453,
-            "taxa_di": 0.13051
+            "dias_corridos": 660,
+            "dias_uteis": 454,
+            "taxa_di": 0.14764
           },
           {
-            "dias_corridos": 670,
+            "dias_corridos": 666,
             "dias_uteis": 458,
-            "taxa_di": 0.13041
+            "taxa_di": 0.14769
           },
           {
-            "dias_corridos": 679,
-            "dias_uteis": 465,
-            "taxa_di": 0.13028
+            "dias_corridos": 678,
+            "dias_uteis": 466,
+            "taxa_di": 0.14778
           },
           {
-            "dias_corridos": 691,
-            "dias_uteis": 472,
-            "taxa_di": 0.13014
+            "dias_corridos": 692,
+            "dias_uteis": 475,
+            "taxa_di": 0.14789
+          },
+          {
+            "dias_corridos": 694,
+            "dias_uteis": 477,
+            "taxa_di": 0.14791
+          },
+          {
+            "dias_corridos": 708,
+            "dias_uteis": 487,
+            "taxa_di": 0.14802
           },
           {
             "dias_corridos": 720,
-            "dias_uteis": 492,
-            "taxa_di": 0.12976
-          },
-          {
-            "dias_corridos": 725,
             "dias_uteis": 494,
-            "taxa_di": 0.12972
+            "taxa_di": 0.14811
           },
           {
-            "dias_corridos": 752,
-            "dias_uteis": 513,
-            "taxa_di": 0.12939
+            "dias_corridos": 723,
+            "dias_uteis": 496,
+            "taxa_di": 0.14814
           },
           {
-            "dias_corridos": 754,
-            "dias_uteis": 515,
-            "taxa_di": 0.12936
+            "dias_corridos": 738,
+            "dias_uteis": 506,
+            "taxa_di": 0.14826
           },
           {
-            "dias_corridos": 773,
-            "dias_uteis": 528,
-            "taxa_di": 0.12915
+            "dias_corridos": 750,
+            "dias_uteis": 514,
+            "taxa_di": 0.14837
+          },
+          {
+            "dias_corridos": 757,
+            "dias_uteis": 519,
+            "taxa_di": 0.14844
+          },
+          {
+            "dias_corridos": 770,
+            "dias_uteis": 526,
+            "taxa_di": 0.14853
           },
           {
             "dias_corridos": 780,
-            "dias_uteis": 533,
-            "taxa_di": 0.12911
+            "dias_uteis": 534,
+            "taxa_di": 0.14863
           },
           {
-            "dias_corridos": 810,
+            "dias_corridos": 813,
             "dias_uteis": 555,
-            "taxa_di": 0.12894
+            "taxa_di": 0.14886
           },
           {
-            "dias_corridos": 816,
-            "dias_uteis": 559,
-            "taxa_di": 0.12892
+            "dias_corridos": 814,
+            "dias_uteis": 556,
+            "taxa_di": 0.14887
           },
           {
             "dias_corridos": 840,
-            "dias_uteis": 575,
-            "taxa_di": 0.1288
+            "dias_uteis": 574,
+            "taxa_di": 0.14906
           },
           {
-            "dias_corridos": 845,
-            "dias_uteis": 578,
-            "taxa_di": 0.12878
+            "dias_corridos": 860,
+            "dias_uteis": 587,
+            "taxa_di": 0.14919
           },
           {
-            "dias_corridos": 864,
-            "dias_uteis": 591,
-            "taxa_di": 0.1287
+            "dias_corridos": 870,
+            "dias_uteis": 595,
+            "taxa_di": 0.14927
           },
           {
-            "dias_corridos": 871,
-            "dias_uteis": 596,
-            "taxa_di": 0.12869
+            "dias_corridos": 902,
+            "dias_uteis": 616,
+            "taxa_di": 0.14946
           },
           {
-            "dias_corridos": 900,
-            "dias_uteis": 614,
-            "taxa_di": 0.12864
-          },
-          {
-            "dias_corridos": 906,
-            "dias_uteis": 618,
-            "taxa_di": 0.12863
-          },
-          {
-            "dias_corridos": 923,
-            "dias_uteis": 631,
-            "taxa_di": 0.1286
+            "dias_corridos": 903,
+            "dias_uteis": 617,
+            "taxa_di": 0.14947
           },
           {
             "dias_corridos": 930,
-            "dias_uteis": 636,
-            "taxa_di": 0.12859
+            "dias_uteis": 635,
+            "taxa_di": 0.14962
           },
           {
-            "dias_corridos": 943,
-            "dias_uteis": 644,
-            "taxa_di": 0.12857
+            "dias_corridos": 951,
+            "dias_uteis": 650,
+            "taxa_di": 0.14974
           },
           {
-            "dias_corridos": 955,
-            "dias_uteis": 652,
-            "taxa_di": 0.12855
-          },
-          {
-            "dias_corridos": 962,
+            "dias_corridos": 960,
             "dias_uteis": 657,
-            "taxa_di": 0.12857
+            "taxa_di": 0.14977
+          },
+          {
+            "dias_corridos": 981,
+            "dias_uteis": 672,
+            "taxa_di": 0.14984
           },
           {
             "dias_corridos": 990,
-            "dias_uteis": 677,
-            "taxa_di": 0.12863
+            "dias_uteis": 679,
+            "taxa_di": 0.14987
           },
           {
-            "dias_corridos": 998,
-            "dias_uteis": 683,
-            "taxa_di": 0.12865
+            "dias_corridos": 995,
+            "dias_uteis": 682,
+            "taxa_di": 0.14988
           },
           {
-            "dias_corridos": 1015,
-            "dias_uteis": 696,
-            "taxa_di": 0.12869
-          },
-          {
-            "dias_corridos": 1020,
+            "dias_corridos": 1021,
             "dias_uteis": 699,
-            "taxa_di": 0.1287
+            "taxa_di": 0.14995
           },
           {
-            "dias_corridos": 1034,
-            "dias_uteis": 708,
-            "taxa_di": 0.12873
-          },
-          {
-            "dias_corridos": 1046,
-            "dias_uteis": 716,
-            "taxa_di": 0.12875
+            "dias_corridos": 1042,
+            "dias_uteis": 714,
+            "taxa_di": 0.15001
           },
           {
             "dias_corridos": 1050,
             "dias_uteis": 720,
-            "taxa_di": 0.12876
+            "taxa_di": 0.15002
           },
           {
-            "dias_corridos": 1081,
-            "dias_uteis": 739,
-            "taxa_di": 0.12879
+            "dias_corridos": 1073,
+            "dias_uteis": 736,
+            "taxa_di": 0.15003
           },
           {
-            "dias_corridos": 1091,
-            "dias_uteis": 746,
-            "taxa_di": 0.12881
+            "dias_corridos": 1080,
+            "dias_uteis": 740,
+            "taxa_di": 0.15005
           },
           {
-            "dias_corridos": 1110,
-            "dias_uteis": 758,
-            "taxa_di": 0.12883
+            "dias_corridos": 1088,
+            "dias_uteis": 745,
+            "taxa_di": 0.15008
           },
           {
-            "dias_corridos": 1138,
-            "dias_uteis": 776,
-            "taxa_di": 0.12886
+            "dias_corridos": 1105,
+            "dias_uteis": 755,
+            "taxa_di": 0.15014
+          },
+          {
+            "dias_corridos": 1112,
+            "dias_uteis": 760,
+            "taxa_di": 0.15018
+          },
+          {
+            "dias_corridos": 1135,
+            "dias_uteis": 775,
+            "taxa_di": 0.15029
           },
           {
             "dias_corridos": 1140,
             "dias_uteis": 778,
-            "taxa_di": 0.12887
+            "taxa_di": 0.1503
           },
           {
-            "dias_corridos": 1172,
+            "dias_corridos": 1170,
             "dias_uteis": 800,
-            "taxa_di": 0.12901
+            "taxa_di": 0.15035
           },
           {
-            "dias_corridos": 1182,
-            "dias_uteis": 806,
-            "taxa_di": 0.12905
+            "dias_corridos": 1179,
+            "dias_uteis": 807,
+            "taxa_di": 0.15037
           },
           {
             "dias_corridos": 1200,
-            "dias_uteis": 818,
-            "taxa_di": 0.12912
+            "dias_uteis": 820,
+            "taxa_di": 0.1504
           },
           {
-            "dias_corridos": 1228,
-            "dias_uteis": 837,
-            "taxa_di": 0.12923
+            "dias_corridos": 1224,
+            "dias_uteis": 836,
+            "taxa_di": 0.15044
           },
           {
-            "dias_corridos": 1271,
-            "dias_uteis": 867,
-            "taxa_di": 0.12951
+            "dias_corridos": 1268,
+            "dias_uteis": 866,
+            "taxa_di": 0.15056
           },
           {
-            "dias_corridos": 1319,
-            "dias_uteis": 900,
-            "taxa_di": 0.12979
+            "dias_corridos": 1315,
+            "dias_uteis": 898,
+            "taxa_di": 0.15068
           },
           {
-            "dias_corridos": 1349,
-            "dias_uteis": 922,
-            "taxa_di": 0.12992
+            "dias_corridos": 1360,
+            "dias_uteis": 931,
+            "taxa_di": 0.15078
           },
           {
-            "dias_corridos": 1363,
-            "dias_uteis": 932,
-            "taxa_di": 0.12998
+            "dias_corridos": 1394,
+            "dias_uteis": 955,
+            "taxa_di": 0.15085
           },
           {
-            "dias_corridos": 1410,
+            "dias_corridos": 1407,
             "dias_uteis": 964,
-            "taxa_di": 0.13015
+            "taxa_di": 0.15088
           },
           {
-            "dias_corridos": 1440,
-            "dias_uteis": 985,
-            "taxa_di": 0.13029
+            "dias_corridos": 1441,
+            "dias_uteis": 988,
+            "taxa_di": 0.15097
           },
           {
-            "dias_corridos": 1456,
-            "dias_uteis": 995,
-            "taxa_di": 0.13036
+            "dias_corridos": 1455,
+            "dias_uteis": 997,
+            "taxa_di": 0.151
           },
           {
-            "dias_corridos": 1503,
-            "dias_uteis": 1025,
-            "taxa_di": 0.13055
+            "dias_corridos": 1485,
+            "dias_uteis": 1018,
+            "taxa_di": 0.15108
           },
           {
-            "dias_corridos": 1547,
-            "dias_uteis": 1057,
-            "taxa_di": 0.13073
+            "dias_corridos": 1500,
+            "dias_uteis": 1027,
+            "taxa_di": 0.15111
           },
           {
-            "dias_corridos": 1592,
-            "dias_uteis": 1086,
-            "taxa_di": 0.13088
+            "dias_corridos": 1546,
+            "dias_uteis": 1059,
+            "taxa_di": 0.15115
           },
           {
-            "dias_corridos": 1636,
-            "dias_uteis": 1116,
-            "taxa_di": 0.13111
+            "dias_corridos": 1576,
+            "dias_uteis": 1079,
+            "taxa_di": 0.15117
           },
           {
-            "dias_corridos": 1683,
-            "dias_uteis": 1148,
-            "taxa_di": 0.13135
+            "dias_corridos": 1589,
+            "dias_uteis": 1088,
+            "taxa_di": 0.15118
           },
           {
-            "dias_corridos": 1728,
-            "dias_uteis": 1181,
-            "taxa_di": 0.1315
+            "dias_corridos": 1633,
+            "dias_uteis": 1117,
+            "taxa_di": 0.15133
           },
           {
-            "dias_corridos": 1762,
+            "dias_corridos": 1651,
+            "dias_uteis": 1129,
+            "taxa_di": 0.15139
+          },
+          {
+            "dias_corridos": 1667,
+            "dias_uteis": 1140,
+            "taxa_di": 0.15144
+          },
+          {
+            "dias_corridos": 1680,
+            "dias_uteis": 1149,
+            "taxa_di": 0.15148
+          },
+          {
+            "dias_corridos": 1725,
+            "dias_uteis": 1182,
+            "taxa_di": 0.15153
+          },
+          {
+            "dias_corridos": 1742,
+            "dias_uteis": 1193,
+            "taxa_di": 0.15155
+          },
+          {
+            "dias_corridos": 1758,
             "dias_uteis": 1205,
-            "taxa_di": 0.13161
+            "taxa_di": 0.15157
           },
           {
-            "dias_corridos": 1775,
-            "dias_uteis": 1214,
-            "taxa_di": 0.13165
+            "dias_corridos": 1772,
+            "dias_uteis": 1215,
+            "taxa_di": 0.15158
           },
           {
-            "dias_corridos": 1802,
-            "dias_uteis": 1233,
-            "taxa_di": 0.13177
+            "dias_corridos": 1800,
+            "dias_uteis": 1235,
+            "taxa_di": 0.1517
           },
           {
-            "dias_corridos": 1823,
-            "dias_uteis": 1247,
-            "taxa_di": 0.13185
+            "dias_corridos": 1819,
+            "dias_uteis": 1248,
+            "taxa_di": 0.15178
           },
           {
-            "dias_corridos": 1853,
-            "dias_uteis": 1268,
-            "taxa_di": 0.13198
+            "dias_corridos": 1833,
+            "dias_uteis": 1257,
+            "taxa_di": 0.15183
           },
           {
-            "dias_corridos": 1868,
-            "dias_uteis": 1277,
-            "taxa_di": 0.13203
+            "dias_corridos": 1849,
+            "dias_uteis": 1269,
+            "taxa_di": 0.15189
           },
           {
-            "dias_corridos": 1914,
-            "dias_uteis": 1309,
-            "taxa_di": 0.13222
+            "dias_corridos": 1865,
+            "dias_uteis": 1279,
+            "taxa_di": 0.15195
           },
           {
-            "dias_corridos": 1944,
-            "dias_uteis": 1329,
-            "taxa_di": 0.13234
+            "dias_corridos": 1910,
+            "dias_uteis": 1308,
+            "taxa_di": 0.152
           },
           {
             "dias_corridos": 2001,
-            "dias_uteis": 1367,
-            "taxa_di": 0.13255
+            "dias_uteis": 1371,
+            "taxa_di": 0.15211
           },
           {
-            "dias_corridos": 2019,
-            "dias_uteis": 1379,
-            "taxa_di": 0.13261
+            "dias_corridos": 2092,
+            "dias_uteis": 1435,
+            "taxa_di": 0.15221
           },
           {
-            "dias_corridos": 2035,
-            "dias_uteis": 1390,
-            "taxa_di": 0.13267
+            "dias_corridos": 2162,
+            "dias_uteis": 1483,
+            "taxa_di": 0.15228
           },
           {
-            "dias_corridos": 2093,
-            "dias_uteis": 1432,
-            "taxa_di": 0.13288
+            "dias_corridos": 2184,
+            "dias_uteis": 1497,
+            "taxa_di": 0.1523
           },
           {
-            "dias_corridos": 2110,
-            "dias_uteis": 1443,
-            "taxa_di": 0.13294
+            "dias_corridos": 2232,
+            "dias_uteis": 1531,
+            "taxa_di": 0.15234
           },
           {
-            "dias_corridos": 2126,
-            "dias_uteis": 1455,
-            "taxa_di": 0.13299
+            "dias_corridos": 2275,
+            "dias_uteis": 1562,
+            "taxa_di": 0.15234
           },
           {
-            "dias_corridos": 2160,
-            "dias_uteis": 1479,
-            "taxa_di": 0.13311
+            "dias_corridos": 2365,
+            "dias_uteis": 1622,
+            "taxa_di": 0.15234
           },
           {
-            "dias_corridos": 2187,
-            "dias_uteis": 1498,
-            "taxa_di": 0.13319
-          },
-          {
-            "dias_corridos": 2233,
-            "dias_uteis": 1529,
-            "taxa_di": 0.13333
-          },
-          {
-            "dias_corridos": 2278,
-            "dias_uteis": 1558,
-            "taxa_di": 0.1334
-          },
-          {
-            "dias_corridos": 2369,
-            "dias_uteis": 1621,
-            "taxa_di": 0.13355
-          },
-          {
-            "dias_corridos": 2460,
-            "dias_uteis": 1685,
-            "taxa_di": 0.13368
+            "dias_corridos": 2456,
+            "dias_uteis": 1686,
+            "taxa_di": 0.15235
           },
           {
             "dias_corridos": 2520,
-            "dias_uteis": 1727,
-            "taxa_di": 0.13377
+            "dias_uteis": 1730,
+            "taxa_di": 0.15235
           },
           {
-            "dias_corridos": 2552,
-            "dias_uteis": 1747,
-            "taxa_di": 0.13381
+            "dias_corridos": 2549,
+            "dias_uteis": 1749,
+            "taxa_di": 0.15235
           },
           {
-            "dias_corridos": 2600,
-            "dias_uteis": 1781,
-            "taxa_di": 0.13387
+            "dias_corridos": 2596,
+            "dias_uteis": 1782,
+            "taxa_di": 0.15235
           },
           {
-            "dias_corridos": 2643,
-            "dias_uteis": 1812,
-            "taxa_di": 0.13392
+            "dias_corridos": 2640,
+            "dias_uteis": 1814,
+            "taxa_di": 0.15234
           },
           {
-            "dias_corridos": 2733,
+            "dias_corridos": 2729,
             "dias_uteis": 1872,
-            "taxa_di": 0.134
+            "taxa_di": 0.15231
           },
           {
-            "dias_corridos": 2824,
-            "dias_uteis": 1936,
-            "taxa_di": 0.13409
+            "dias_corridos": 2821,
+            "dias_uteis": 1937,
+            "taxa_di": 0.15229
           },
           {
             "dias_corridos": 2880,
-            "dias_uteis": 1975,
-            "taxa_di": 0.13414
+            "dias_uteis": 1978,
+            "taxa_di": 0.15228
           },
           {
-            "dias_corridos": 2917,
-            "dias_uteis": 1999,
-            "taxa_di": 0.13417
+            "dias_corridos": 2914,
+            "dias_uteis": 2000,
+            "taxa_di": 0.15227
           },
           {
-            "dias_corridos": 2964,
-            "dias_uteis": 2032,
-            "taxa_di": 0.13421
+            "dias_corridos": 2961,
+            "dias_uteis": 2030,
+            "taxa_di": 0.15226
           },
           {
-            "dias_corridos": 3008,
-            "dias_uteis": 2064,
-            "taxa_di": 0.13423
+            "dias_corridos": 3005,
+            "dias_uteis": 2060,
+            "taxa_di": 0.15222
           },
           {
-            "dias_corridos": 3097,
-            "dias_uteis": 2122,
-            "taxa_di": 0.13426
+            "dias_corridos": 3094,
+            "dias_uteis": 2121,
+            "taxa_di": 0.15215
           },
           {
-            "dias_corridos": 3189,
-            "dias_uteis": 2187,
-            "taxa_di": 0.13429
+            "dias_corridos": 3186,
+            "dias_uteis": 2186,
+            "taxa_di": 0.15207
           },
           {
             "dias_corridos": 3240,
             "dias_uteis": 2223,
-            "taxa_di": 0.1343
+            "taxa_di": 0.15203
           },
           {
-            "dias_corridos": 3282,
-            "dias_uteis": 2250,
-            "taxa_di": 0.13432
+            "dias_corridos": 3279,
+            "dias_uteis": 2249,
+            "taxa_di": 0.152
           },
           {
-            "dias_corridos": 3329,
-            "dias_uteis": 2280,
-            "taxa_di": 0.13433
+            "dias_corridos": 3326,
+            "dias_uteis": 2279,
+            "taxa_di": 0.15197
           },
           {
-            "dias_corridos": 3373,
-            "dias_uteis": 2310,
-            "taxa_di": 0.1343
+            "dias_corridos": 3370,
+            "dias_uteis": 2311,
+            "taxa_di": 0.15196
           },
           {
-            "dias_corridos": 3462,
-            "dias_uteis": 2371,
-            "taxa_di": 0.13424
+            "dias_corridos": 3460,
+            "dias_uteis": 2370,
+            "taxa_di": 0.15195
           },
           {
-            "dias_corridos": 3554,
-            "dias_uteis": 2436,
-            "taxa_di": 0.13418
+            "dias_corridos": 3552,
+            "dias_uteis": 2435,
+            "taxa_di": 0.15194
           },
           {
-            "dias_corridos": 3601,
-            "dias_uteis": 2468,
-            "taxa_di": 0.13415
+            "dias_corridos": 3600,
+            "dias_uteis": 2469,
+            "taxa_di": 0.15194
           },
           {
-            "dias_corridos": 3647,
-            "dias_uteis": 2499,
-            "taxa_di": 0.13413
+            "dias_corridos": 3646,
+            "dias_uteis": 2501,
+            "taxa_di": 0.15193
           },
           {
-            "dias_corridos": 3694,
-            "dias_uteis": 2529,
-            "taxa_di": 0.1341
+            "dias_corridos": 3692,
+            "dias_uteis": 2532,
+            "taxa_di": 0.15193
           },
           {
-            "dias_corridos": 3738,
-            "dias_uteis": 2561,
-            "taxa_di": 0.13409
+            "dias_corridos": 3739,
+            "dias_uteis": 2563,
+            "taxa_di": 0.15189
           },
           {
-            "dias_corridos": 3828,
-            "dias_uteis": 2620,
-            "taxa_di": 0.13408
+            "dias_corridos": 3825,
+            "dias_uteis": 2622,
+            "taxa_di": 0.15183
           },
           {
-            "dias_corridos": 3920,
-            "dias_uteis": 2685,
-            "taxa_di": 0.13407
+            "dias_corridos": 3919,
+            "dias_uteis": 2687,
+            "taxa_di": 0.15176
           },
           {
-            "dias_corridos": 3960,
-            "dias_uteis": 2713,
-            "taxa_di": 0.13406
+            "dias_corridos": 3961,
+            "dias_uteis": 2716,
+            "taxa_di": 0.15173
           },
           {
-            "dias_corridos": 4014,
-            "dias_uteis": 2751,
-            "taxa_di": 0.13406
+            "dias_corridos": 4010,
+            "dias_uteis": 2749,
+            "taxa_di": 0.1517
           },
           {
-            "dias_corridos": 4060,
-            "dias_uteis": 2782,
-            "taxa_di": 0.13405
+            "dias_corridos": 4059,
+            "dias_uteis": 2781,
+            "taxa_di": 0.15167
           },
           {
-            "dias_corridos": 4107,
-            "dias_uteis": 2813,
-            "taxa_di": 0.13395
+            "dias_corridos": 4101,
+            "dias_uteis": 2811,
+            "taxa_di": 0.15163
           },
           {
-            "dias_corridos": 4193,
+            "dias_corridos": 4192,
             "dias_uteis": 2872,
-            "taxa_di": 0.13377
+            "taxa_di": 0.15156
           },
           {
-            "dias_corridos": 4287,
-            "dias_uteis": 2937,
-            "taxa_di": 0.13358
+            "dias_corridos": 4283,
+            "dias_uteis": 2936,
+            "taxa_di": 0.15148
           },
           {
-            "dias_corridos": 4322,
-            "dias_uteis": 2961,
+            "dias_corridos": 4320,
+            "dias_uteis": 2962,
+            "taxa_di": 0.15145
+          },
+          {
+            "dias_corridos": 4375,
+            "dias_uteis": 2998,
+            "taxa_di": 0.15141
+          },
+          {
+            "dias_corridos": 4423,
+            "dias_uteis": 3032,
+            "taxa_di": 0.15137
+          },
+          {
+            "dias_corridos": 4466,
+            "dias_uteis": 3063,
+            "taxa_di": 0.15135
+          },
+          {
+            "dias_corridos": 4556,
+            "dias_uteis": 3123,
+            "taxa_di": 0.1513
+          },
+          {
+            "dias_corridos": 4647,
+            "dias_uteis": 3187,
+            "taxa_di": 0.15126
+          },
+          {
+            "dias_corridos": 4682,
+            "dias_uteis": 3211,
+            "taxa_di": 0.15124
+          },
+          {
+            "dias_corridos": 4740,
+            "dias_uteis": 3250,
+            "taxa_di": 0.15121
+          },
+          {
+            "dias_corridos": 4787,
+            "dias_uteis": 3283,
+            "taxa_di": 0.15119
+          },
+          {
+            "dias_corridos": 4831,
+            "dias_uteis": 3313,
+            "taxa_di": 0.15118
+          },
+          {
+            "dias_corridos": 4921,
+            "dias_uteis": 3375,
+            "taxa_di": 0.15116
+          },
+          {
+            "dias_corridos": 5013,
+            "dias_uteis": 3440,
+            "taxa_di": 0.15113
+          },
+          {
+            "dias_corridos": 5040,
+            "dias_uteis": 3458,
+            "taxa_di": 0.15113
+          },
+          {
+            "dias_corridos": 5106,
+            "dias_uteis": 3503,
+            "taxa_di": 0.15111
+          },
+          {
+            "dias_corridos": 5153,
+            "dias_uteis": 3533,
+            "taxa_di": 0.1511
+          },
+          {
+            "dias_corridos": 5197,
+            "dias_uteis": 3565,
+            "taxa_di": 0.15109
+          },
+          {
+            "dias_corridos": 5286,
+            "dias_uteis": 3624,
+            "taxa_di": 0.15107
+          },
+          {
+            "dias_corridos": 5378,
+            "dias_uteis": 3689,
+            "taxa_di": 0.15105
+          },
+          {
+            "dias_corridos": 5400,
+            "dias_uteis": 3705,
+            "taxa_di": 0.15105
+          },
+          {
+            "dias_corridos": 5473,
+            "dias_uteis": 3755,
+            "taxa_di": 0.15103
+          },
+          {
+            "dias_corridos": 5566,
+            "dias_uteis": 3817,
+            "taxa_di": 0.15101
+          },
+          {
+            "dias_corridos": 5580,
+            "dias_uteis": 3827,
+            "taxa_di": 0.15101
+          },
+          {
+            "dias_corridos": 5651,
+            "dias_uteis": 3875,
+            "taxa_di": 0.151
+          },
+          {
+            "dias_corridos": 5743,
+            "dias_uteis": 3940,
+            "taxa_di": 0.15098
+          },
+          {
+            "dias_corridos": 5837,
+            "dias_uteis": 4006,
+            "taxa_di": 0.15096
+          },
+          {
+            "dias_corridos": 5928,
+            "dias_uteis": 4066,
+            "taxa_di": 0.15095
+          },
+          {
+            "dias_corridos": 6016,
+            "dias_uteis": 4127,
+            "taxa_di": 0.15093
+          },
+          {
+            "dias_corridos": 6110,
+            "dias_uteis": 4192,
+            "taxa_di": 0.15091
+          },
+          {
+            "dias_corridos": 6201,
+            "dias_uteis": 4254,
+            "taxa_di": 0.1509
+          },
+          {
+            "dias_corridos": 6292,
+            "dias_uteis": 4316,
+            "taxa_di": 0.15089
+          },
+          {
+            "dias_corridos": 6383,
+            "dias_uteis": 4377,
+            "taxa_di": 0.15087
+          },
+          {
+            "dias_corridos": 6474,
+            "dias_uteis": 4441,
+            "taxa_di": 0.15086
+          },
+          {
+            "dias_corridos": 6567,
+            "dias_uteis": 4504,
+            "taxa_di": 0.15085
+          },
+          {
+            "dias_corridos": 6658,
+            "dias_uteis": 4569,
+            "taxa_di": 0.15083
+          },
+          {
+            "dias_corridos": 6747,
+            "dias_uteis": 4627,
+            "taxa_di": 0.15082
+          },
+          {
+            "dias_corridos": 6839,
+            "dias_uteis": 4692,
+            "taxa_di": 0.15081
+          },
+          {
+            "dias_corridos": 7023,
+            "dias_uteis": 4815,
+            "taxa_di": 0.15079
+          },
+          {
+            "dias_corridos": 7202,
+            "dias_uteis": 4939,
+            "taxa_di": 0.15076
+          },
+          {
+            "dias_corridos": 7204,
+            "dias_uteis": 4941,
+            "taxa_di": 0.15076
+          },
+          {
+            "dias_corridos": 7388,
+            "dias_uteis": 5066,
+            "taxa_di": 0.15074
+          },
+          {
+            "dias_corridos": 7569,
+            "dias_uteis": 5190,
+            "taxa_di": 0.15072
+          },
+          {
+            "dias_corridos": 7757,
+            "dias_uteis": 5318,
+            "taxa_di": 0.1507
+          },
+          {
+            "dias_corridos": 7937,
+            "dias_uteis": 5442,
+            "taxa_di": 0.15069
+          },
+          {
+            "dias_corridos": 8119,
+            "dias_uteis": 5566,
+            "taxa_di": 0.15067
+          },
+          {
+            "dias_corridos": 8301,
+            "dias_uteis": 5691,
+            "taxa_di": 0.15065
+          },
+          {
+            "dias_corridos": 8484,
+            "dias_uteis": 5818,
+            "taxa_di": 0.15064
+          },
+          {
+            "dias_corridos": 8665,
+            "dias_uteis": 5942,
+            "taxa_di": 0.15062
+          },
+          {
+            "dias_corridos": 9001,
+            "dias_uteis": 6172,
+            "taxa_di": 0.15059
+          },
+          {
+            "dias_corridos": 10401,
+            "dias_uteis": 7131,
+            "taxa_di": 0.1505
+          },
+          {
+            "dias_corridos": 10800,
+            "dias_uteis": 7405,
+            "taxa_di": 0.15048
+          },
+          {
+            "dias_corridos": 12319,
+            "dias_uteis": 8448,
+            "taxa_di": 0.15041
+          }
+        ]
+      },
+      "1 ano": {
+        "data": "2025-12-01",
+        "pontos": [
+          {
+            "dias_corridos": 1,
+            "dias_uteis": 1,
+            "taxa_di": 0.149
+          },
+          {
+            "dias_corridos": 7,
+            "dias_uteis": 5,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 11,
+            "dias_uteis": 9,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 14,
+            "dias_uteis": 10,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 15,
+            "dias_uteis": 11,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 16,
+            "dias_uteis": 12,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 17,
+            "dias_uteis": 13,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 18,
+            "dias_uteis": 14,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 21,
+            "dias_uteis": 15,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 22,
+            "dias_uteis": 16,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 25,
+            "dias_uteis": 18,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 28,
+            "dias_uteis": 19,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 29,
+            "dias_uteis": 20,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 30,
+            "dias_uteis": 21,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 32,
+            "dias_uteis": 22,
+            "taxa_di": 0.14899
+          },
+          {
+            "dias_corridos": 44,
+            "dias_uteis": 30,
+            "taxa_di": 0.14896
+          },
+          {
+            "dias_corridos": 45,
+            "dias_uteis": 31,
+            "taxa_di": 0.14895
+          },
+          {
+            "dias_corridos": 46,
+            "dias_uteis": 32,
+            "taxa_di": 0.14895
+          },
+          {
+            "dias_corridos": 49,
+            "dias_uteis": 33,
+            "taxa_di": 0.14895
+          },
+          {
+            "dias_corridos": 50,
+            "dias_uteis": 34,
+            "taxa_di": 0.14895
+          },
+          {
+            "dias_corridos": 51,
+            "dias_uteis": 35,
+            "taxa_di": 0.14894
+          },
+          {
+            "dias_corridos": 52,
+            "dias_uteis": 36,
+            "taxa_di": 0.14894
+          },
+          {
+            "dias_corridos": 58,
+            "dias_uteis": 40,
+            "taxa_di": 0.14893
+          },
+          {
+            "dias_corridos": 59,
+            "dias_uteis": 41,
+            "taxa_di": 0.14893
+          },
+          {
+            "dias_corridos": 60,
+            "dias_uteis": 42,
+            "taxa_di": 0.14893
+          },
+          {
+            "dias_corridos": 63,
+            "dias_uteis": 43,
+            "taxa_di": 0.14893
+          },
+          {
+            "dias_corridos": 79,
+            "dias_uteis": 53,
+            "taxa_di": 0.14862
+          },
+          {
+            "dias_corridos": 80,
+            "dias_uteis": 54,
+            "taxa_di": 0.1486
+          },
+          {
+            "dias_corridos": 81,
+            "dias_uteis": 55,
+            "taxa_di": 0.14858
+          },
+          {
+            "dias_corridos": 86,
+            "dias_uteis": 58,
+            "taxa_di": 0.14851
+          },
+          {
+            "dias_corridos": 87,
+            "dias_uteis": 59,
+            "taxa_di": 0.14849
+          },
+          {
+            "dias_corridos": 88,
+            "dias_uteis": 60,
+            "taxa_di": 0.14847
+          },
+          {
+            "dias_corridos": 91,
+            "dias_uteis": 61,
+            "taxa_di": 0.14845
+          },
+          {
+            "dias_corridos": 105,
+            "dias_uteis": 71,
+            "taxa_di": 0.1481
+          },
+          {
+            "dias_corridos": 106,
+            "dias_uteis": 72,
+            "taxa_di": 0.14807
+          },
+          {
+            "dias_corridos": 107,
+            "dias_uteis": 73,
+            "taxa_di": 0.14804
+          },
+          {
+            "dias_corridos": 108,
+            "dias_uteis": 74,
+            "taxa_di": 0.14801
+          },
+          {
+            "dias_corridos": 109,
+            "dias_uteis": 75,
+            "taxa_di": 0.14799
+          },
+          {
+            "dias_corridos": 112,
+            "dias_uteis": 76,
+            "taxa_di": 0.14796
+          },
+          {
+            "dias_corridos": 120,
+            "dias_uteis": 82,
+            "taxa_di": 0.14781
+          },
+          {
+            "dias_corridos": 121,
+            "dias_uteis": 83,
+            "taxa_di": 0.14779
+          },
+          {
+            "dias_corridos": 134,
+            "dias_uteis": 91,
+            "taxa_di": 0.14739
+          },
+          {
+            "dias_corridos": 135,
+            "dias_uteis": 92,
+            "taxa_di": 0.14734
+          },
+          {
+            "dias_corridos": 136,
+            "dias_uteis": 93,
+            "taxa_di": 0.1473
+          },
+          {
+            "dias_corridos": 144,
+            "dias_uteis": 98,
+            "taxa_di": 0.14709
+          },
+          {
+            "dias_corridos": 148,
+            "dias_uteis": 100,
+            "taxa_di": 0.14701
+          },
+          {
+            "dias_corridos": 150,
+            "dias_uteis": 102,
+            "taxa_di": 0.14694
+          },
+          {
+            "dias_corridos": 154,
+            "dias_uteis": 103,
+            "taxa_di": 0.1469
+          },
+          {
+            "dias_corridos": 163,
+            "dias_uteis": 110,
+            "taxa_di": 0.14635
+          },
+          {
+            "dias_corridos": 165,
+            "dias_uteis": 112,
+            "taxa_di": 0.14621
+          },
+          {
+            "dias_corridos": 171,
+            "dias_uteis": 116,
+            "taxa_di": 0.14593
+          },
+          {
+            "dias_corridos": 179,
+            "dias_uteis": 122,
+            "taxa_di": 0.14556
+          },
+          {
+            "dias_corridos": 182,
+            "dias_uteis": 123,
+            "taxa_di": 0.1455
+          },
+          {
+            "dias_corridos": 198,
+            "dias_uteis": 134,
+            "taxa_di": 0.14478
+          },
+          {
+            "dias_corridos": 199,
+            "dias_uteis": 135,
+            "taxa_di": 0.14472
+          },
+          {
+            "dias_corridos": 200,
+            "dias_uteis": 136,
+            "taxa_di": 0.14466
+          },
+          {
+            "dias_corridos": 207,
+            "dias_uteis": 141,
+            "taxa_di": 0.14438
+          },
+          {
+            "dias_corridos": 210,
+            "dias_uteis": 142,
+            "taxa_di": 0.14433
+          },
+          {
+            "dias_corridos": 211,
+            "dias_uteis": 143,
+            "taxa_di": 0.14427
+          },
+          {
+            "dias_corridos": 212,
+            "dias_uteis": 144,
+            "taxa_di": 0.14422
+          },
+          {
+            "dias_corridos": 226,
+            "dias_uteis": 154,
+            "taxa_di": 0.14357
+          },
+          {
+            "dias_corridos": 234,
+            "dias_uteis": 160,
+            "taxa_di": 0.14322
+          },
+          {
+            "dias_corridos": 240,
+            "dias_uteis": 164,
+            "taxa_di": 0.143
+          },
+          {
+            "dias_corridos": 241,
+            "dias_uteis": 165,
+            "taxa_di": 0.14294
+          },
+          {
+            "dias_corridos": 242,
+            "dias_uteis": 166,
+            "taxa_di": 0.14289
+          },
+          {
+            "dias_corridos": 245,
+            "dias_uteis": 167,
+            "taxa_di": 0.14284
+          },
+          {
+            "dias_corridos": 254,
+            "dias_uteis": 174,
+            "taxa_di": 0.14232
+          },
+          {
+            "dias_corridos": 259,
+            "dias_uteis": 177,
+            "taxa_di": 0.14211
+          },
+          {
+            "dias_corridos": 269,
+            "dias_uteis": 185,
+            "taxa_di": 0.14158
+          },
+          {
+            "dias_corridos": 270,
+            "dias_uteis": 186,
+            "taxa_di": 0.14151
+          },
+          {
+            "dias_corridos": 273,
+            "dias_uteis": 187,
+            "taxa_di": 0.14145
+          },
+          {
+            "dias_corridos": 274,
+            "dias_uteis": 188,
+            "taxa_di": 0.14139
+          },
+          {
+            "dias_corridos": 288,
+            "dias_uteis": 197,
+            "taxa_di": 0.14075
+          },
+          {
+            "dias_corridos": 289,
+            "dias_uteis": 198,
+            "taxa_di": 0.14068
+          },
+          {
+            "dias_corridos": 295,
+            "dias_uteis": 202,
+            "taxa_di": 0.14042
+          },
+          {
+            "dias_corridos": 301,
+            "dias_uteis": 206,
+            "taxa_di": 0.14016
+          },
+          {
+            "dias_corridos": 303,
+            "dias_uteis": 208,
+            "taxa_di": 0.14004
+          },
+          {
+            "dias_corridos": 304,
+            "dias_uteis": 209,
+            "taxa_di": 0.13998
+          },
+          {
+            "dias_corridos": 317,
+            "dias_uteis": 217,
+            "taxa_di": 0.1394
+          },
+          {
+            "dias_corridos": 319,
+            "dias_uteis": 219,
+            "taxa_di": 0.13926
+          },
+          {
+            "dias_corridos": 330,
+            "dias_uteis": 226,
+            "taxa_di": 0.1388
+          },
+          {
+            "dias_corridos": 331,
+            "dias_uteis": 227,
+            "taxa_di": 0.13874
+          },
+          {
+            "dias_corridos": 333,
+            "dias_uteis": 229,
+            "taxa_di": 0.13861
+          },
+          {
+            "dias_corridos": 337,
+            "dias_uteis": 230,
+            "taxa_di": 0.13855
+          },
+          {
+            "dias_corridos": 350,
+            "dias_uteis": 239,
+            "taxa_di": 0.13799
+          },
+          {
+            "dias_corridos": 352,
+            "dias_uteis": 241,
+            "taxa_di": 0.13787
+          },
+          {
+            "dias_corridos": 353,
+            "dias_uteis": 242,
+            "taxa_di": 0.13782
+          },
+          {
+            "dias_corridos": 360,
+            "dias_uteis": 246,
+            "taxa_di": 0.13759
+          },
+          {
+            "dias_corridos": 364,
+            "dias_uteis": 248,
+            "taxa_di": 0.13748
+          },
+          {
+            "dias_corridos": 365,
+            "dias_uteis": 249,
+            "taxa_di": 0.13742
+          },
+          {
+            "dias_corridos": 380,
+            "dias_uteis": 260,
+            "taxa_di": 0.13676
+          },
+          {
+            "dias_corridos": 382,
+            "dias_uteis": 262,
+            "taxa_di": 0.13664
+          },
+          {
+            "dias_corridos": 392,
+            "dias_uteis": 267,
+            "taxa_di": 0.13637
+          },
+          {
+            "dias_corridos": 394,
+            "dias_uteis": 269,
+            "taxa_di": 0.13626
+          },
+          {
+            "dias_corridos": 399,
+            "dias_uteis": 271,
+            "taxa_di": 0.13615
+          },
+          {
+            "dias_corridos": 410,
+            "dias_uteis": 280,
+            "taxa_di": 0.13568
+          },
+          {
+            "dias_corridos": 420,
+            "dias_uteis": 286,
+            "taxa_di": 0.13539
+          },
+          {
+            "dias_corridos": 424,
+            "dias_uteis": 290,
+            "taxa_di": 0.1352
+          },
+          {
+            "dias_corridos": 441,
+            "dias_uteis": 299,
+            "taxa_di": 0.13479
+          },
+          {
+            "dias_corridos": 442,
+            "dias_uteis": 300,
+            "taxa_di": 0.13474
+          },
+          {
+            "dias_corridos": 443,
+            "dias_uteis": 301,
+            "taxa_di": 0.1347
+          },
+          {
+            "dias_corridos": 450,
+            "dias_uteis": 306,
+            "taxa_di": 0.13448
+          },
+          {
+            "dias_corridos": 452,
+            "dias_uteis": 308,
+            "taxa_di": 0.1344
+          },
+          {
+            "dias_corridos": 469,
+            "dias_uteis": 319,
+            "taxa_di": 0.13396
+          },
+          {
+            "dias_corridos": 483,
+            "dias_uteis": 328,
+            "taxa_di": 0.13362
+          },
+          {
+            "dias_corridos": 485,
+            "dias_uteis": 330,
+            "taxa_di": 0.13355
+          },
+          {
+            "dias_corridos": 486,
+            "dias_uteis": 331,
             "taxa_di": 0.13351
           },
           {
-            "dias_corridos": 4378,
-            "dias_uteis": 2999,
-            "taxa_di": 0.13341
+            "dias_corridos": 499,
+            "dias_uteis": 340,
+            "taxa_di": 0.13314
           },
           {
-            "dias_corridos": 4427,
-            "dias_uteis": 3031,
-            "taxa_di": 0.13332
+            "dias_corridos": 511,
+            "dias_uteis": 347,
+            "taxa_di": 0.13286
           },
           {
-            "dias_corridos": 4469,
-            "dias_uteis": 3061,
-            "taxa_di": 0.13328
+            "dias_corridos": 532,
+            "dias_uteis": 362,
+            "taxa_di": 0.1323
           },
           {
-            "dias_corridos": 4560,
-            "dias_uteis": 3122,
-            "taxa_di": 0.1332
+            "dias_corridos": 540,
+            "dias_uteis": 368,
+            "taxa_di": 0.13209
           },
           {
-            "dias_corridos": 4651,
-            "dias_uteis": 3186,
-            "taxa_di": 0.13312
+            "dias_corridos": 562,
+            "dias_uteis": 383,
+            "taxa_di": 0.1316
+          },
+          {
+            "dias_corridos": 570,
+            "dias_uteis": 389,
+            "taxa_di": 0.13141
+          },
+          {
+            "dias_corridos": 577,
+            "dias_uteis": 394,
+            "taxa_di": 0.13126
+          },
+          {
+            "dias_corridos": 602,
+            "dias_uteis": 411,
+            "taxa_di": 0.13078
+          },
+          {
+            "dias_corridos": 609,
+            "dias_uteis": 416,
+            "taxa_di": 0.13065
+          },
+          {
+            "dias_corridos": 623,
+            "dias_uteis": 426,
+            "taxa_di": 0.13039
+          },
+          {
+            "dias_corridos": 625,
+            "dias_uteis": 428,
+            "taxa_di": 0.13034
+          },
+          {
+            "dias_corridos": 630,
+            "dias_uteis": 431,
+            "taxa_di": 0.13027
+          },
+          {
+            "dias_corridos": 653,
+            "dias_uteis": 447,
+            "taxa_di": 0.12989
+          },
+          {
+            "dias_corridos": 660,
+            "dias_uteis": 452,
+            "taxa_di": 0.12977
+          },
+          {
+            "dias_corridos": 669,
+            "dias_uteis": 459,
+            "taxa_di": 0.12962
+          },
+          {
+            "dias_corridos": 681,
+            "dias_uteis": 466,
+            "taxa_di": 0.12948
+          },
+          {
+            "dias_corridos": 690,
+            "dias_uteis": 473,
+            "taxa_di": 0.12934
+          },
+          {
+            "dias_corridos": 715,
+            "dias_uteis": 488,
+            "taxa_di": 0.12905
+          },
+          {
+            "dias_corridos": 721,
+            "dias_uteis": 492,
+            "taxa_di": 0.12898
+          },
+          {
+            "dias_corridos": 744,
+            "dias_uteis": 509,
+            "taxa_di": 0.12868
+          },
+          {
+            "dias_corridos": 750,
+            "dias_uteis": 513,
+            "taxa_di": 0.12861
+          },
+          {
+            "dias_corridos": 763,
+            "dias_uteis": 522,
+            "taxa_di": 0.12846
+          },
+          {
+            "dias_corridos": 780,
+            "dias_uteis": 535,
+            "taxa_di": 0.12833
+          },
+          {
+            "dias_corridos": 806,
+            "dias_uteis": 553,
+            "taxa_di": 0.12815
+          },
+          {
+            "dias_corridos": 812,
+            "dias_uteis": 557,
+            "taxa_di": 0.12812
+          },
+          {
+            "dias_corridos": 835,
+            "dias_uteis": 572,
+            "taxa_di": 0.12798
+          },
+          {
+            "dias_corridos": 840,
+            "dias_uteis": 575,
+            "taxa_di": 0.12795
+          },
+          {
+            "dias_corridos": 854,
+            "dias_uteis": 585,
+            "taxa_di": 0.12787
+          },
+          {
+            "dias_corridos": 870,
+            "dias_uteis": 596,
+            "taxa_di": 0.12782
+          },
+          {
+            "dias_corridos": 896,
+            "dias_uteis": 612,
+            "taxa_di": 0.12775
+          },
+          {
+            "dias_corridos": 900,
+            "dias_uteis": 616,
+            "taxa_di": 0.12773
+          },
+          {
+            "dias_corridos": 913,
+            "dias_uteis": 625,
+            "taxa_di": 0.12769
+          },
+          {
+            "dias_corridos": 931,
+            "dias_uteis": 636,
+            "taxa_di": 0.12765
+          },
+          {
+            "dias_corridos": 933,
+            "dias_uteis": 638,
+            "taxa_di": 0.12764
+          },
+          {
+            "dias_corridos": 945,
+            "dias_uteis": 646,
+            "taxa_di": 0.12761
+          },
+          {
+            "dias_corridos": 960,
+            "dias_uteis": 657,
+            "taxa_di": 0.12762
+          },
+          {
+            "dias_corridos": 988,
+            "dias_uteis": 677,
+            "taxa_di": 0.12763
+          },
+          {
+            "dias_corridos": 990,
+            "dias_uteis": 679,
+            "taxa_di": 0.12763
+          },
+          {
+            "dias_corridos": 1005,
+            "dias_uteis": 690,
+            "taxa_di": 0.12763
+          },
+          {
+            "dias_corridos": 1022,
+            "dias_uteis": 700,
+            "taxa_di": 0.12764
+          },
+          {
+            "dias_corridos": 1024,
+            "dias_uteis": 702,
+            "taxa_di": 0.12764
+          },
+          {
+            "dias_corridos": 1036,
+            "dias_uteis": 710,
+            "taxa_di": 0.12764
+          },
+          {
+            "dias_corridos": 1050,
+            "dias_uteis": 719,
+            "taxa_di": 0.12763
+          },
+          {
+            "dias_corridos": 1081,
+            "dias_uteis": 740,
+            "taxa_di": 0.12762
+          },
+          {
+            "dias_corridos": 1110,
+            "dias_uteis": 760,
+            "taxa_di": 0.12761
+          },
+          {
+            "dias_corridos": 1128,
+            "dias_uteis": 770,
+            "taxa_di": 0.1276
+          },
+          {
+            "dias_corridos": 1141,
+            "dias_uteis": 779,
+            "taxa_di": 0.12764
+          },
+          {
+            "dias_corridos": 1171,
+            "dias_uteis": 799,
+            "taxa_di": 0.12772
+          },
+          {
+            "dias_corridos": 1172,
+            "dias_uteis": 800,
+            "taxa_di": 0.12772
+          },
+          {
+            "dias_corridos": 1200,
+            "dias_uteis": 820,
+            "taxa_di": 0.1278
+          },
+          {
+            "dias_corridos": 1218,
+            "dias_uteis": 831,
+            "taxa_di": 0.12784
+          },
+          {
+            "dias_corridos": 1261,
+            "dias_uteis": 861,
+            "taxa_di": 0.12804
+          },
+          {
+            "dias_corridos": 1309,
+            "dias_uteis": 894,
+            "taxa_di": 0.12824
+          },
+          {
+            "dias_corridos": 1339,
+            "dias_uteis": 916,
+            "taxa_di": 0.12835
+          },
+          {
+            "dias_corridos": 1353,
+            "dias_uteis": 926,
+            "taxa_di": 0.1284
+          },
+          {
+            "dias_corridos": 1400,
+            "dias_uteis": 958,
+            "taxa_di": 0.12854
+          },
+          {
+            "dias_corridos": 1442,
+            "dias_uteis": 986,
+            "taxa_di": 0.1287
+          },
+          {
+            "dias_corridos": 1446,
+            "dias_uteis": 989,
+            "taxa_di": 0.12871
+          },
+          {
+            "dias_corridos": 1493,
+            "dias_uteis": 1019,
+            "taxa_di": 0.12887
+          },
+          {
+            "dias_corridos": 1537,
+            "dias_uteis": 1051,
+            "taxa_di": 0.12898
+          },
+          {
+            "dias_corridos": 1582,
+            "dias_uteis": 1080,
+            "taxa_di": 0.12907
+          },
+          {
+            "dias_corridos": 1626,
+            "dias_uteis": 1110,
+            "taxa_di": 0.12925
+          },
+          {
+            "dias_corridos": 1673,
+            "dias_uteis": 1142,
+            "taxa_di": 0.12944
+          },
+          {
+            "dias_corridos": 1718,
+            "dias_uteis": 1175,
+            "taxa_di": 0.12955
+          },
+          {
+            "dias_corridos": 1752,
+            "dias_uteis": 1199,
+            "taxa_di": 0.12962
+          },
+          {
+            "dias_corridos": 1765,
+            "dias_uteis": 1208,
+            "taxa_di": 0.12965
+          },
+          {
+            "dias_corridos": 1800,
+            "dias_uteis": 1233,
+            "taxa_di": 0.1298
+          },
+          {
+            "dias_corridos": 1813,
+            "dias_uteis": 1241,
+            "taxa_di": 0.12985
+          },
+          {
+            "dias_corridos": 1843,
+            "dias_uteis": 1262,
+            "taxa_di": 0.12997
+          },
+          {
+            "dias_corridos": 1858,
+            "dias_uteis": 1271,
+            "taxa_di": 0.13002
+          },
+          {
+            "dias_corridos": 1904,
+            "dias_uteis": 1303,
+            "taxa_di": 0.13018
+          },
+          {
+            "dias_corridos": 1934,
+            "dias_uteis": 1323,
+            "taxa_di": 0.13027
+          },
+          {
+            "dias_corridos": 1991,
+            "dias_uteis": 1361,
+            "taxa_di": 0.13044
+          },
+          {
+            "dias_corridos": 2009,
+            "dias_uteis": 1373,
+            "taxa_di": 0.1305
+          },
+          {
+            "dias_corridos": 2025,
+            "dias_uteis": 1384,
+            "taxa_di": 0.13054
+          },
+          {
+            "dias_corridos": 2083,
+            "dias_uteis": 1426,
+            "taxa_di": 0.13072
+          },
+          {
+            "dias_corridos": 2100,
+            "dias_uteis": 1437,
+            "taxa_di": 0.13076
+          },
+          {
+            "dias_corridos": 2116,
+            "dias_uteis": 1449,
+            "taxa_di": 0.13081
+          },
+          {
+            "dias_corridos": 2160,
+            "dias_uteis": 1481,
+            "taxa_di": 0.13093
+          },
+          {
+            "dias_corridos": 2177,
+            "dias_uteis": 1492,
+            "taxa_di": 0.13097
+          },
+          {
+            "dias_corridos": 2223,
+            "dias_uteis": 1523,
+            "taxa_di": 0.13108
+          },
+          {
+            "dias_corridos": 2268,
+            "dias_uteis": 1552,
+            "taxa_di": 0.13114
+          },
+          {
+            "dias_corridos": 2359,
+            "dias_uteis": 1615,
+            "taxa_di": 0.13125
+          },
+          {
+            "dias_corridos": 2450,
+            "dias_uteis": 1679,
+            "taxa_di": 0.13136
+          },
+          {
+            "dias_corridos": 2520,
+            "dias_uteis": 1727,
+            "taxa_di": 0.13144
+          },
+          {
+            "dias_corridos": 2542,
+            "dias_uteis": 1741,
+            "taxa_di": 0.13146
+          },
+          {
+            "dias_corridos": 2590,
+            "dias_uteis": 1775,
+            "taxa_di": 0.13151
+          },
+          {
+            "dias_corridos": 2633,
+            "dias_uteis": 1806,
+            "taxa_di": 0.13153
+          },
+          {
+            "dias_corridos": 2723,
+            "dias_uteis": 1866,
+            "taxa_di": 0.13158
+          },
+          {
+            "dias_corridos": 2814,
+            "dias_uteis": 1930,
+            "taxa_di": 0.13163
+          },
+          {
+            "dias_corridos": 2880,
+            "dias_uteis": 1976,
+            "taxa_di": 0.13166
+          },
+          {
+            "dias_corridos": 2907,
+            "dias_uteis": 1993,
+            "taxa_di": 0.13167
+          },
+          {
+            "dias_corridos": 2954,
+            "dias_uteis": 2026,
+            "taxa_di": 0.13169
+          },
+          {
+            "dias_corridos": 2998,
+            "dias_uteis": 2058,
+            "taxa_di": 0.1317
+          },
+          {
+            "dias_corridos": 3087,
+            "dias_uteis": 2116,
+            "taxa_di": 0.13173
+          },
+          {
+            "dias_corridos": 3179,
+            "dias_uteis": 2181,
+            "taxa_di": 0.13175
+          },
+          {
+            "dias_corridos": 3241,
+            "dias_uteis": 2223,
+            "taxa_di": 0.13176
+          },
+          {
+            "dias_corridos": 3272,
+            "dias_uteis": 2244,
+            "taxa_di": 0.13177
+          },
+          {
+            "dias_corridos": 3319,
+            "dias_uteis": 2274,
+            "taxa_di": 0.13178
+          },
+          {
+            "dias_corridos": 3363,
+            "dias_uteis": 2304,
+            "taxa_di": 0.13174
+          },
+          {
+            "dias_corridos": 3452,
+            "dias_uteis": 2365,
+            "taxa_di": 0.13167
+          },
+          {
+            "dias_corridos": 3544,
+            "dias_uteis": 2430,
+            "taxa_di": 0.1316
+          },
+          {
+            "dias_corridos": 3600,
+            "dias_uteis": 2469,
+            "taxa_di": 0.13156
+          },
+          {
+            "dias_corridos": 3637,
+            "dias_uteis": 2493,
+            "taxa_di": 0.13154
+          },
+          {
+            "dias_corridos": 3684,
+            "dias_uteis": 2523,
+            "taxa_di": 0.13151
+          },
+          {
+            "dias_corridos": 3728,
+            "dias_uteis": 2555,
+            "taxa_di": 0.13151
+          },
+          {
+            "dias_corridos": 3818,
+            "dias_uteis": 2614,
+            "taxa_di": 0.1315
+          },
+          {
+            "dias_corridos": 3910,
+            "dias_uteis": 2679,
+            "taxa_di": 0.13149
+          },
+          {
+            "dias_corridos": 3962,
+            "dias_uteis": 2715,
+            "taxa_di": 0.13149
+          },
+          {
+            "dias_corridos": 4004,
+            "dias_uteis": 2745,
+            "taxa_di": 0.13148
+          },
+          {
+            "dias_corridos": 4050,
+            "dias_uteis": 2776,
+            "taxa_di": 0.13148
+          },
+          {
+            "dias_corridos": 4097,
+            "dias_uteis": 2807,
+            "taxa_di": 0.1314
+          },
+          {
+            "dias_corridos": 4183,
+            "dias_uteis": 2866,
+            "taxa_di": 0.13124
+          },
+          {
+            "dias_corridos": 4277,
+            "dias_uteis": 2931,
+            "taxa_di": 0.13108
+          },
+          {
+            "dias_corridos": 4320,
+            "dias_uteis": 2961,
+            "taxa_di": 0.131
+          },
+          {
+            "dias_corridos": 4368,
+            "dias_uteis": 2993,
+            "taxa_di": 0.13093
+          },
+          {
+            "dias_corridos": 4417,
+            "dias_uteis": 3025,
+            "taxa_di": 0.13085
+          },
+          {
+            "dias_corridos": 4459,
+            "dias_uteis": 3055,
+            "taxa_di": 0.13079
+          },
+          {
+            "dias_corridos": 4550,
+            "dias_uteis": 3116,
+            "taxa_di": 0.13067
+          },
+          {
+            "dias_corridos": 4641,
+            "dias_uteis": 3180,
+            "taxa_di": 0.13054
           },
           {
             "dias_corridos": 4680,
-            "dias_uteis": 3206,
-            "taxa_di": 0.13309
+            "dias_uteis": 3208,
+            "taxa_di": 0.13049
           },
           {
-            "dias_corridos": 4743,
-            "dias_uteis": 3248,
-            "taxa_di": 0.13304
+            "dias_corridos": 4733,
+            "dias_uteis": 3242,
+            "taxa_di": 0.13043
           },
           {
-            "dias_corridos": 4791,
-            "dias_uteis": 3282,
-            "taxa_di": 0.133
+            "dias_corridos": 4781,
+            "dias_uteis": 3276,
+            "taxa_di": 0.13037
           },
           {
-            "dias_corridos": 4834,
-            "dias_uteis": 3313,
-            "taxa_di": 0.13299
+            "dias_corridos": 4824,
+            "dias_uteis": 3307,
+            "taxa_di": 0.13036
           },
           {
-            "dias_corridos": 4924,
-            "dias_uteis": 3373,
-            "taxa_di": 0.13297
+            "dias_corridos": 4914,
+            "dias_uteis": 3367,
+            "taxa_di": 0.13034
           },
           {
-            "dias_corridos": 5015,
-            "dias_uteis": 3437,
-            "taxa_di": 0.13296
+            "dias_corridos": 5005,
+            "dias_uteis": 3431,
+            "taxa_di": 0.13033
           },
           {
             "dias_corridos": 5040,
             "dias_uteis": 3455,
-            "taxa_di": 0.13295
+            "taxa_di": 0.13032
           },
           {
-            "dias_corridos": 5108,
-            "dias_uteis": 3500,
-            "taxa_di": 0.13294
+            "dias_corridos": 5098,
+            "dias_uteis": 3494,
+            "taxa_di": 0.13031
           },
           {
-            "dias_corridos": 5155,
-            "dias_uteis": 3533,
-            "taxa_di": 0.13293
+            "dias_corridos": 5145,
+            "dias_uteis": 3527,
+            "taxa_di": 0.1303
           },
           {
-            "dias_corridos": 5199,
-            "dias_uteis": 3563,
-            "taxa_di": 0.13292
+            "dias_corridos": 5189,
+            "dias_uteis": 3557,
+            "taxa_di": 0.13029
           },
           {
-            "dias_corridos": 5289,
-            "dias_uteis": 3625,
-            "taxa_di": 0.13291
+            "dias_corridos": 5279,
+            "dias_uteis": 3619,
+            "taxa_di": 0.13028
           },
           {
-            "dias_corridos": 5381,
-            "dias_uteis": 3690,
-            "taxa_di": 0.13289
+            "dias_corridos": 5371,
+            "dias_uteis": 3684,
+            "taxa_di": 0.13026
           },
           {
             "dias_corridos": 5400,
-            "dias_uteis": 3703,
-            "taxa_di": 0.13289
+            "dias_uteis": 3704,
+            "taxa_di": 0.13026
           },
           {
-            "dias_corridos": 5474,
-            "dias_uteis": 3753,
-            "taxa_di": 0.13288
+            "dias_corridos": 5464,
+            "dias_uteis": 3747,
+            "taxa_di": 0.13025
           },
           {
-            "dias_corridos": 5565,
-            "dias_uteis": 3815,
-            "taxa_di": 0.13286
+            "dias_corridos": 5555,
+            "dias_uteis": 3809,
+            "taxa_di": 0.13023
           },
           {
-            "dias_corridos": 5584,
-            "dias_uteis": 3826,
-            "taxa_di": 0.13286
+            "dias_corridos": 5580,
+            "dias_uteis": 3824,
+            "taxa_di": 0.13023
           },
           {
-            "dias_corridos": 5654,
-            "dias_uteis": 3874,
-            "taxa_di": 0.13285
+            "dias_corridos": 5644,
+            "dias_uteis": 3868,
+            "taxa_di": 0.13022
           },
           {
-            "dias_corridos": 5746,
-            "dias_uteis": 3939,
-            "taxa_di": 0.13284
+            "dias_corridos": 5736,
+            "dias_uteis": 3933,
+            "taxa_di": 0.13021
           },
           {
-            "dias_corridos": 5841,
-            "dias_uteis": 4005,
-            "taxa_di": 0.13282
+            "dias_corridos": 5831,
+            "dias_uteis": 3999,
+            "taxa_di": 0.13019
           },
           {
-            "dias_corridos": 5934,
-            "dias_uteis": 4067,
-            "taxa_di": 0.13281
+            "dias_corridos": 5924,
+            "dias_uteis": 4061,
+            "taxa_di": 0.13018
           },
           {
-            "dias_corridos": 6019,
-            "dias_uteis": 4125,
-            "taxa_di": 0.1328
+            "dias_corridos": 6009,
+            "dias_uteis": 4119,
+            "taxa_di": 0.13017
           },
           {
-            "dias_corridos": 6111,
-            "dias_uteis": 4190,
-            "taxa_di": 0.13279
+            "dias_corridos": 6101,
+            "dias_uteis": 4184,
+            "taxa_di": 0.13016
           },
           {
-            "dias_corridos": 6205,
-            "dias_uteis": 4256,
-            "taxa_di": 0.13277
+            "dias_corridos": 6195,
+            "dias_uteis": 4250,
+            "taxa_di": 0.13014
           },
           {
-            "dias_corridos": 6296,
-            "dias_uteis": 4316,
-            "taxa_di": 0.13276
+            "dias_corridos": 6286,
+            "dias_uteis": 4310,
+            "taxa_di": 0.13013
           },
           {
-            "dias_corridos": 6384,
-            "dias_uteis": 4377,
-            "taxa_di": 0.13275
+            "dias_corridos": 6374,
+            "dias_uteis": 4371,
+            "taxa_di": 0.13012
           },
           {
-            "dias_corridos": 6478,
-            "dias_uteis": 4442,
-            "taxa_di": 0.13274
+            "dias_corridos": 6468,
+            "dias_uteis": 4436,
+            "taxa_di": 0.13011
           },
           {
-            "dias_corridos": 6569,
-            "dias_uteis": 4504,
-            "taxa_di": 0.13273
+            "dias_corridos": 6559,
+            "dias_uteis": 4498,
+            "taxa_di": 0.1301
           },
           {
-            "dias_corridos": 6660,
-            "dias_uteis": 4566,
-            "taxa_di": 0.13272
+            "dias_corridos": 6650,
+            "dias_uteis": 4560,
+            "taxa_di": 0.13009
           },
           {
-            "dias_corridos": 6751,
-            "dias_uteis": 4627,
-            "taxa_di": 0.13271
+            "dias_corridos": 6741,
+            "dias_uteis": 4621,
+            "taxa_di": 0.13008
           },
           {
-            "dias_corridos": 6842,
-            "dias_uteis": 4691,
-            "taxa_di": 0.1327
+            "dias_corridos": 6832,
+            "dias_uteis": 4685,
+            "taxa_di": 0.13007
           },
           {
-            "dias_corridos": 6935,
-            "dias_uteis": 4754,
-            "taxa_di": 0.13269
+            "dias_corridos": 6925,
+            "dias_uteis": 4748,
+            "taxa_di": 0.13007
           },
           {
-            "dias_corridos": 7026,
-            "dias_uteis": 4819,
-            "taxa_di": 0.13269
+            "dias_corridos": 7016,
+            "dias_uteis": 4813,
+            "taxa_di": 0.13006
           },
           {
-            "dias_corridos": 7115,
-            "dias_uteis": 4877,
-            "taxa_di": 0.13268
+            "dias_corridos": 7105,
+            "dias_uteis": 4871,
+            "taxa_di": 0.13005
+          },
+          {
+            "dias_corridos": 7197,
+            "dias_uteis": 4936,
+            "taxa_di": 0.13004
           },
           {
             "dias_corridos": 7200,
-            "dias_uteis": 4937,
-            "taxa_di": 0.13267
+            "dias_uteis": 4939,
+            "taxa_di": 0.13004
           },
           {
-            "dias_corridos": 7207,
-            "dias_uteis": 4942,
-            "taxa_di": 0.13267
+            "dias_corridos": 7381,
+            "dias_uteis": 5059,
+            "taxa_di": 0.13002
           },
           {
-            "dias_corridos": 7391,
-            "dias_uteis": 5065,
-            "taxa_di": 0.13265
+            "dias_corridos": 7562,
+            "dias_uteis": 5185,
+            "taxa_di": 0.13001
           },
           {
-            "dias_corridos": 7572,
-            "dias_uteis": 5191,
-            "taxa_di": 0.13264
+            "dias_corridos": 7746,
+            "dias_uteis": 5310,
+            "taxa_di": 0.12999
           },
           {
-            "dias_corridos": 7756,
-            "dias_uteis": 5316,
-            "taxa_di": 0.13262
+            "dias_corridos": 7927,
+            "dias_uteis": 5434,
+            "taxa_di": 0.12998
           },
           {
-            "dias_corridos": 7937,
-            "dias_uteis": 5440,
-            "taxa_di": 0.13261
+            "dias_corridos": 8115,
+            "dias_uteis": 5562,
+            "taxa_di": 0.12997
           },
           {
-            "dias_corridos": 8125,
-            "dias_uteis": 5568,
-            "taxa_di": 0.1326
+            "dias_corridos": 8295,
+            "dias_uteis": 5686,
+            "taxa_di": 0.12995
           },
           {
-            "dias_corridos": 8305,
-            "dias_uteis": 5692,
-            "taxa_di": 0.13258
+            "dias_corridos": 8477,
+            "dias_uteis": 5810,
+            "taxa_di": 0.12994
           },
           {
-            "dias_corridos": 8487,
-            "dias_uteis": 5816,
-            "taxa_di": 0.13257
+            "dias_corridos": 8659,
+            "dias_uteis": 5935,
+            "taxa_di": 0.12993
           },
           {
-            "dias_corridos": 8669,
-            "dias_uteis": 5941,
-            "taxa_di": 0.13256
+            "dias_corridos": 8842,
+            "dias_uteis": 6062,
+            "taxa_di": 0.12992
           },
           {
-            "dias_corridos": 8852,
-            "dias_uteis": 6068,
-            "taxa_di": 0.13255
+            "dias_corridos": 9002,
+            "dias_uteis": 6171,
+            "taxa_di": 0.12991
           },
           {
-            "dias_corridos": 9000,
-            "dias_uteis": 6169,
-            "taxa_di": 0.13254
+            "dias_corridos": 9023,
+            "dias_uteis": 6186,
+            "taxa_di": 0.12991
           },
           {
-            "dias_corridos": 9033,
-            "dias_uteis": 6192,
-            "taxa_di": 0.13254
-          },
-          {
-            "dias_corridos": 10769,
-            "dias_uteis": 7381,
-            "taxa_di": 0.13245
+            "dias_corridos": 10759,
+            "dias_uteis": 7375,
+            "taxa_di": 0.12982
           },
           {
             "dias_corridos": 10801,
             "dias_uteis": 7404,
-            "taxa_di": 0.13245
+            "taxa_di": 0.12982
           },
           {
-            "dias_corridos": 12687,
-            "dias_uteis": 8698,
-            "taxa_di": 0.13239
+            "dias_corridos": 12677,
+            "dias_uteis": 8692,
+            "taxa_di": 0.12976
           }
         ]
       }
